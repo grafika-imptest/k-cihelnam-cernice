@@ -174,26 +174,47 @@
   });
 })();
 
-/* Homepage: situace ↔ tlačítka vchodů (hover/focus zvýrazní obojí, klik otevře nabídku vchodu) */
+/* Homepage: situace ↔ tlačítka vchodů (hover/focus zvýrazní obojí + popup se souhrnem domu nad kurzorem, klik otevře nabídku vchodu) */
 (function () {
   document.querySelectorAll('[data-ent-link]').forEach(function (box) {
     var ents = box.querySelectorAll('.kc-ent[data-ent]'), btns = box.querySelectorAll('[data-ent-btn]');
-    function hl(e) {
+    var tip = box.querySelector('[data-etip]'), info = {}, cur = null;
+    try { info = JSON.parse(box.dataset.entInfo || '{}'); } catch (e) {}
+    function tipHtml(i) {
+      return '<div class="kc-etip__h">' + i.b + '</div><div class="kc-etip__s">vchod ' + i.e + ' · ' + i.floors + '</div>'
+        + '<div class="kc-etip__n"><b>' + i.total + '</b> bytů</div>'
+        + '<div class="kc-etip__lay">' + i.lay.map(function (l) { return '<span>' + l[0] + ' <small>' + l[1] + '×</small></span>'; }).join('') + '</div>'
+        + '<dl><dt>Plochy</dt><dd>' + i.min + ' – ' + i.max + ' m²</dd>'
+        + (i.garden ? '<dt>V 1. NP</dt><dd>' + i.garden + '× terasa se zahradou</dd>' : '')
+        + (i.loggia ? '<dt>Lodžie</dt><dd>' + i.loggia + ' bytů</dd>' : '')
+        + '<dt>Cena</dt><dd>s ceníkem</dd></dl>'
+        + '<div class="kc-etip__go">Klikněte pro výběr bytu →</div>';
+    }
+    function place(x, y) { var r = box.getBoundingClientRect(), w = tip.offsetWidth / 2; tip.style.left = Math.min(Math.max(x - r.left, w + 4), r.width - w - 4) + 'px'; tip.style.top = (y - r.top) + 'px'; tip.classList.toggle('is-below', y - tip.offsetHeight - 24 < 90); }
+    function hl(e, x, y) {
       ents.forEach(function (g) { g.classList.toggle('is-active', g.dataset.ent === e); });
       btns.forEach(function (b) { b.classList.toggle('is-active', b.dataset.entBtn === e); });
+      if (!tip) return;
+      if (!e || !info[e]) { tip.classList.remove('is-on'); cur = null; return; }
+      if (cur !== e) { tip.innerHTML = tipHtml(info[e]); cur = e; }
+      if (x != null) place(x, y);
+      tip.classList.add('is-on');
     }
+    function anchor(el) { var r = el.getBoundingClientRect(); return [r.left + r.width / 2, r.top + 4]; }
     function go(e) { var b = box.querySelector('[data-ent-btn="' + e + '"]'); if (b) location.href = b.href; }
     ents.forEach(function (g) {
-      g.addEventListener('pointerenter', function () { hl(g.dataset.ent); });
-      g.addEventListener('focus', function () { hl(g.dataset.ent); });
+      g.addEventListener('pointermove', function (ev) { hl(g.dataset.ent, ev.clientX, ev.clientY); });
+      g.addEventListener('pointerleave', function () { hl(null); });
+      g.addEventListener('focus', function () { var a = anchor(g); hl(g.dataset.ent, a[0], a[1]); });
+      g.addEventListener('blur', function () { hl(null); });
       g.addEventListener('click', function () { go(g.dataset.ent); });
       g.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); go(g.dataset.ent); } });
     });
     btns.forEach(function (b) {
-      b.addEventListener('pointerenter', function () { hl(b.dataset.entBtn); });
-      b.addEventListener('focus', function () { hl(b.dataset.entBtn); });
+      b.addEventListener('pointerenter', function () { var a = anchor(b); hl(b.dataset.entBtn, a[0], a[1]); });
+      b.addEventListener('pointerleave', function () { hl(null); });
+      b.addEventListener('focus', function () { var a = anchor(b); hl(b.dataset.entBtn, a[0], a[1]); });
+      b.addEventListener('blur', function () { hl(null); });
     });
-    box.addEventListener('pointerleave', function () { hl(null); });
-    box.addEventListener('focusout', function (ev) { if (!box.contains(ev.relatedTarget)) hl(null); });
   });
 })();

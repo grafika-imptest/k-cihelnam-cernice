@@ -4,7 +4,8 @@ import json, os, sys
 import pymupdf
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 p = pymupdf.open(sys.argv[1])[0]
-CLIP = pymupdf.Rect(40, 425, 365, 740)
+CLIP = pymupdf.Rect(40, 425, 365, 740)          # výřez pro nabídku
+WIDE = pymupdf.Rect(28, 436, 402, 752)          # celé okolí, které PDF obsahuje (homepage, plán přes celou sekci)
 ENT_FILL = {(0.87, 0.75, 0.77): 6, (0.86, 0.91, 0.96): 5, (0.86, 0.86, 0.75): 4, (1.0, 0.96, 0.84): 3, (0.95, 0.84, 0.77): 1, (0.94, 0.82, 0.87): 2}
 BUILDING = {1: 'BD1', 2: 'BD1', 3: 'BD2', 4: 'BD2', 5: 'BD3', 6: 'BD3'}
 f = lambda v: round(v, 1)
@@ -29,7 +30,7 @@ col = lambda c: None if c is None else '#%02x%02x%02x' % tuple(int(round(v * 255
 base, ents = [], {}
 for g in p.get_drawings():
     r = g['rect']
-    if not r.intersects(CLIP) or r.y0 < 420: continue
+    if not r.intersects(WIDE) or r.y0 < 420 or r.y1 > 752 or r.x0 > 376: continue  # bez měřítka a bloku kontaktů
     d = path(g['items'])
     if not d: continue
     fill = tuple(round(x, 2) for x in g['fill']) if g.get('fill') else None
@@ -51,13 +52,13 @@ for b in p.get_text('dict')['blocks']:
     for l in b.get('lines', []):
         t = ''.join(s['text'] for s in l['spans']).strip()
         x0, y0, x1, y1 = l['bbox']
-        if y0 < 420 or y0 > 740 or x0 > 365 or len(t) < 3: continue
+        if y0 < 420 or y0 > 750 or x0 > 376 or len(t) < 3: continue
         dx, dy = l['dir']
         import math
         ang = round(math.degrees(math.atan2(dy, dx)))
         o = l['spans'][0]['origin']
         labels.append({'text': t.replace('◀', '').replace('▶', '').strip(), 'x': f(o[0]), 'y': f(o[1]), 'rotate': ang})
 json.dump({'_meta': {'source': 'Soupis bytových jednotek / schéma areálu, projectstudio8, 10. 12. 2026 (vektor PDF, překresleno 1:1)', 'note': 'Schematické, není to katastrální situace. Polygony = 6 samostatných vstupů.'},
-           'viewBox': [CLIP.x0, CLIP.y0, CLIP.width, CLIP.height], 'base': base, 'entrances': [ents[k] for k in sorted(ents)], 'labels': labels},
+           'viewBox': [CLIP.x0, CLIP.y0, CLIP.width, CLIP.height], 'viewBoxWide': [WIDE.x0, WIDE.y0, WIDE.width, WIDE.height], 'base': base, 'entrances': [ents[k] for k in sorted(ents)], 'labels': labels},
           open(os.path.join(ROOT, 'content', 'siteplan.json'), 'w', encoding='utf8'), ensure_ascii=False)
 print(len(base), 'base paths;', sorted(ents), 'entrances;', [l['text'] for l in labels])

@@ -17,9 +17,10 @@ export const badge = (u) => html`<span class="badge badge--${u.status}">${STATUS
 const where = (u) => `${u.building} · vchod ${u.entrance} · ${FLOOR_LABEL[u.floor]}`;
 
 /* ---------------------------------------------------------------- SitePlan (vektor ze schématu klienta) */
-export function sitePlanSvg(c, { highlight = null, interactive = true, cls = '' } = {}) {
+export function sitePlanSvg(c, { highlight = null, interactive = true, cls = '', wide = false } = {}) {
   const sp = c.siteplan; const [x, y, w, h] = sp.viewBox;
-  return html`<svg class="splan kc-splan ${cls}" viewBox="${x} ${y} ${w} ${h}" role="img" aria-label="Schéma areálu K Cihelnám se šesti vstupy">
+  const vb = wide && sp.viewBoxWide ? sp.viewBoxWide : sp.viewBox;
+  return html`<svg class="splan kc-splan ${cls}" viewBox="${vb.join(' ')}" role="img" aria-label="Schéma areálu K Cihelnám se šesti vstupy">
     <g class="kc-splan__base">${sp.base.map((b) => html`<path d="${b.d}" fill="${b.fill || 'none'}" stroke="${b.stroke || 'none'}" stroke-width="${b.w || 0}"/>`)}</g>
     ${sp.entrances.map((e) => {
       const s = c.stats[e.id];
@@ -167,6 +168,17 @@ export function UnitSelector(p, c) {
 }
 
 /* ---------------------------------------------------------------- SelectorTeaser (homepage) */
+// souhrn za vchod pro popup nad situací (bytový dům, vchod, počty, dispozice, plochy, podlaží)
+function entInfo(c) {
+  const out = {};
+  for (let e = 1; e <= 6; e++) {
+    const s = c.stats[`V${e}`]; const us = c.units.filter((u) => u.entrance === e);
+    const b = us[0].building; const floors = [...new Set(us.map((u) => u.floor))].sort();
+    out[e] = { b: BUILDINGS[b].name, e, total: s.total, lay: s.layouts.map((l) => [l, s.byLayout[l]]), min: num(s.areaMin), max: num(s.areaMax), garden: s.garden,
+      floors: floors.length > 1 ? `${FLOOR_LABEL[floors[0]].replace(' NP', '')}–${FLOOR_LABEL[floors.at(-1)]}` : FLOOR_LABEL[floors[0]], loggia: us.filter((u) => u.areas.loggia).length };
+  }
+  return out;
+}
 export function SelectorTeaser(p, c) {
   return html`<section class="sec steaser kc-steaser">
   <div class="wrap steaser__grid">
@@ -180,9 +192,10 @@ export function SelectorTeaser(p, c) {
       </ul>
       <a class="btn" href="${url('nabidka/')}">Vybrat jednotku ${icon('arrow', 'i--arrow')}</a>
     </div>
-    <div class="steaser__plan kc-steaser__plan" data-reveal data-ent-link>
-      ${sitePlanSvg(c, { cls: 'kc-splan--teaser' })}
+    <div class="kc-steaser__plan" data-ent-link data-ent-info="${JSON.stringify(entInfo(c))}">
+      <div class="kc-steaser__map">${sitePlanSvg(c, { cls: 'kc-splan--teaser', wide: true })}</div>
       <div class="kc-steaser__ents">${[1, 2, 3, 4, 5, 6].map((e) => html`<a href="${url(`nabidka/?vchod=${e}`)}" data-ent-btn="${e}"><b>${e}</b><span>${c.stats[`V${e}`].total} bytů</span></a>`)}</div>
+      <div class="kc-etip" role="tooltip" aria-hidden="true" data-etip></div>
     </div>
   </div>
 </section>`;
