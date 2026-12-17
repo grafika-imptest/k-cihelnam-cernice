@@ -1,0 +1,10 @@
+{
+  "path": "lokalita/", "section": "lokalita/", "title": "Lokalita",
+  "description": "Plzeň 8 – Černice: sportovní areál K Cihelnám, Tyršova ZŠ a MŠ, OC Olympia Plzeň. Lokalita projektu K Cihelnám.",
+  "blocks": [
+    { "type": "PageHero", "eyebrow": "Lokalita", "title": "Černice – město na dosah, vlastní čtvrť kolem vás", "lead": "Jižní část Plzně: rezidenční prostředí s městským zázemím, nový sportovní areál a obchody v okolí.", "image": "kc-0035", "imageAlt": "Areál z výšky s okolím Černic" },
+    { "type": "LocationFull" },
+    { "type": "Gallery", "eyebrow": "Areál a okolí", "title": "Kudy povede vaše cesta domů", "ids": ["kc-0000", "kc-0011", "kc-0029"], "layout": "row" },
+    { "type": "CTA", "eyebrow": "Nabídka bytů", "title": "Bydlení v Černicích", "text": "70 bytů 1+kk až 4+kk ve třech domech kolem zeleného vnitrobloku.", "button": "Vybrat jednotku", "href": "nabidka/", "image": "kc-0023" }
+  ]
+}

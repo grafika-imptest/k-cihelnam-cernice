@@ -1,0 +1,10 @@
+{
+  "path": "nabidka/", "section": "nabidka/", "title": "Nabídka bytů",
+  "description": "70 bytů 1+kk až 4+kk v projektu K Cihelnám, Černice – výběr podle domu, vchodu, podlaží, dispozice a plochy. Půdorysy a prodejní listy.",
+  "scripts": ["selector.js"],
+  "blocks": [
+    { "type": "PageHero", "eyebrow": "Nabídka bytů", "title": "Vyberte jednotku", "lead": "Tři domy, šest vstupů, tři podlaží. Klikněte na vchod v situaci, na byt v přehledu, nebo filtrujte podle dispozice a plochy.", "crumbs": [{ "label": "Úvod", "href": "" }, { "label": "Nabídka bytů" }] },
+    { "type": "UnitSelector" },
+    { "type": "CTA", "eyebrow": "Registrace zájemců", "title": "Ceník dostanete jako první", "text": "Zaregistrujte se – jakmile zveřejníme ceny a zahájíme prodej, ozveme se vám.", "button": "Registrovat zájem", "href": "kontakt/", "image": "kc-0057", "imageAlt": "Ilustrační interiér s výstupem na lodžii" }
+  ]
+}

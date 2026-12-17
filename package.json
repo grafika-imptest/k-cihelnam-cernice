@@ -1,0 +1,19 @@
+{
+  "name": "k-cihelnam-cernice",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Návrh webu K Cihelnám, Černice (IKO Plzeň) – statický generátor, data oddělená od UI, bloky = budoucí CMS bloky.",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "build:pages": "BASE_PATH=/k-cihelnam-cernice/ node src/build.mjs",
+    "serve": "node serve.mjs 5320",
+    "deploy": "bash scripts/deploy-pages.sh"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^23.0.0"
+  }
+}

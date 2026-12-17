@@ -1,0 +1,8 @@
+{
+  "path": "kontakt/", "section": "kontakt/", "title": "Kontakt",
+  "description": "Kontakt na prodej bytů K Cihelnám, Černice – IKO stavby s.r.o., Plzeň. Registrace zájemců.",
+  "blocks": [
+    { "type": "PageHero", "eyebrow": "Kontakt", "title": "Prodej bytů K Cihelnám", "lead": "Zaregistrujte se jako zájemce, nebo nám rovnou zavolejte.", "crumbs": [{ "label": "Úvod", "href": "" }, { "label": "Kontakt" }] },
+    { "type": "ContactForm", "eyebrow": "Registrace zájemců", "title": "Získejte informace jako první" }
+  ]
+}

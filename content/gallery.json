@@ -1,0 +1,18 @@
+{
+  "_meta": { "note": "Vizualizace klienta (Nextcloud, K_Cihelnam_XXXX_v91.jpg). Štítky: vnitroblok, terasy, fasady, areal, interier." },
+  "filters": [["vse", "Vše"], ["vnitroblok", "Vnitroblok"], ["terasy", "Střešní terasy"], ["fasady", "Fasády"], ["areal", "Areál"], ["interier", "Interiér"]],
+  "items": [
+    { "id": "kc-0023", "alt": "Vnitroblok s pískovištěm, lavičkami a zelení", "tags": ["vnitroblok"] },
+    { "id": "kc-0039", "alt": "Společná pobytová terasa na střeše", "tags": ["terasy"] },
+    { "id": "kc-0021", "alt": "Cihelná fasáda a vstup z vnitrobloku", "tags": ["fasady", "vnitroblok"] },
+    { "id": "kc-0044", "alt": "Pohled z lodžie do zeleného vnitrobloku", "tags": ["vnitroblok"] },
+    { "id": "kc-0019", "alt": "Detail fasády s cihelnými pásky u vstupu", "tags": ["fasady"] },
+    { "id": "kc-0029", "alt": "Letecký pohled na tři bytové domy", "tags": ["areal"] },
+    { "id": "kc-0042", "alt": "Večerní vnitroblok z lodžie", "tags": ["vnitroblok"] },
+    { "id": "kc-0000", "alt": "Bytový dům z ulice K Cihelnám", "tags": ["fasady"] },
+    { "id": "kc-0011", "alt": "Chodník podél bytového domu", "tags": ["fasady"] },
+    { "id": "kc-0035", "alt": "Areál z výšky se zelenými střechami", "tags": ["areal", "terasy"] },
+    { "id": "kc-0051", "alt": "Ilustrační interiér obývacího pokoje s kuchyní", "tags": ["interier"], "note": "Ilustrační – vybavení není součástí standardu" },
+    { "id": "kc-0057", "alt": "Ilustrační interiér s výstupem na lodžii", "tags": ["interier"], "note": "Ilustrační – vybavení není součástí standardu" }
+  ]
+}

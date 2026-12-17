@@ -1,0 +1,49 @@
+{
+  "_meta": { "note": "Globální nastavení webu (CMS: Nastavení webu). Zdroje: marketingový podklad klienta (DOCX, D. Šťastný), prodejní listy 10. 12. 2026, ikoplzen.cz." },
+  "name": "K Cihelnám, Černice",
+  "lockup": ["K Cihelnám", "Černice"],
+  "_src_lockup": "Loga_Projekty.pdf (podznačka IKO K Cihelnám / Černice).",
+  "tagline": "Byt? Tady dostanete mnohem víc.",
+  "_src_tagline": "Doporučený hlavní slogan – marketingový podklad klienta, kap. 1.",
+  "description": "Objevte nový projekt K Cihelnám v Plzni-Černicích. 70 bytů ve třech domech, zelený vnitroblok, společné střešní terasy a podzemní parkování.",
+  "_src_description": "Meta description – marketingový podklad, kap. 8 SEO.",
+  "nav": [
+    { "label": "Projekt", "href": "projekt/" },
+    { "label": "Nabídka bytů", "href": "nabidka/" },
+    { "label": "Standardy", "href": "standardy/" },
+    { "label": "Lokalita", "href": "lokalita/" },
+    { "label": "Financování", "href": "financovani/" },
+    { "label": "Aktuality", "href": "aktuality/" },
+    { "label": "Developer", "href": "developer/" },
+    { "label": "Kontakt", "href": "kontakt/" }
+  ],
+  "sales": {
+    "title": "Prodej bytů",
+    "phone": "371 656 916",
+    "phoneHref": "+420371656916",
+    "email": "projekty@ikoplzen.cz",
+    "_src": "Patička prodejních listů 10. 12. 2026. Jméno obchodníka a příjemce poptávek – K OVĚŘENÍ (CRM zadání)."
+  },
+  "company": {
+    "name": "IKO stavby s.r.o.",
+    "address": "Vltavínová 1334/3, 326 00 Plzeň",
+    "phone": "371 656 911",
+    "email": "iko@ikoplzen.cz",
+    "ico": "29120543",
+    "register": "Společnost IKO stavby s.r.o. je zapsána v obchodním rejstříku vedeném Krajským soudem v Plzni, oddíl C, vložka 26510.",
+    "web": "https://www.ikoplzen.cz/",
+    "projectCard": "https://www.ikoplzen.cz/pripravujeme/k-cihelnam-cernice#zajem",
+    "gdpr": "https://www.ikoplzen.cz/gdpr"
+  },
+  "projectAddress": "mezi ulicemi K Cihelnám, V Hliníku a K Losiné, Plzeň 8 – Černice",
+  "otherProjects": [
+    { "name": "Rezidence Slovanské údolí", "href": "https://rezidenceslovanskeudoli.cz/" },
+    { "name": "Zruč-Senec – Ke Střílně", "href": "https://senec-kestrilne.cz/" },
+    { "name": "Mýto – U Sladovny", "href": "https://myto-usladovny.cz/" },
+    { "name": "Nové Skvrňany", "href": "https://iko-noveskvrnany.cz/" },
+    { "name": "Újezd – jih", "href": "https://ujezd-jih.cz/" },
+    { "name": "Radobyčice – Břízová", "href": "https://radobycice-brizova.cz/" }
+  ],
+  "claim": "Stavíme tam, kde sami chceme bydlet.",
+  "_src_claim": "Claim IKO – dle podkladu použít jako podpis značky, ne jako claim projektu."
+}

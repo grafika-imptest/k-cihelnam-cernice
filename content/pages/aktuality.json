@@ -1,0 +1,9 @@
+{
+  "path": "aktuality/", "section": "aktuality/", "title": "Aktuality",
+  "description": "Aktuality z projektu K Cihelnám, Černice – milníky přípravy a výstavby, fotografie a videa.",
+  "scripts": ["news.js"],
+  "blocks": [
+    { "type": "PageHero", "eyebrow": "Aktuality", "title": "Novinky z projektu", "lead": "Milníky přípravy a výstavby, fotografie ze stavby, vizualizace a videa.", "crumbs": [{ "label": "Úvod", "href": "" }, { "label": "Aktuality" }] },
+    { "type": "NewsList", "filters": true }
+  ]
+}

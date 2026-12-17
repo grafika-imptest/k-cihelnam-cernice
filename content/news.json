@@ -1,0 +1,13 @@
+{
+  "_meta": { "note": "Aktuality – NÁVRH obsahu pro první verzi. Data a texty schválí klient. Typy: projekt, stavba, video, clanek." },
+  "items": [
+    { "slug": "registrace-zajemcu", "type": "projekt", "date": "2026-12", "dateLabel": "prosinec 2026", "title": "Spouštíme registraci zájemců o byty K Cihelnám",
+      "perex": "Zaregistrujte se a o zveřejnění ceníku a zahájení prodeje se dozvíte jako první. Registrace je nezávazná.", "cover": "media/viz/kc-0023", "verify": "Datum a znění schválí klient." },
+    { "slug": "video-areal", "type": "video", "date": "2026-12", "dateLabel": "prosinec 2026", "title": "Video: první pohled na areál K Cihelnám",
+      "perex": "Prolet nad třemi bytovými domy, zeleným vnitroblokem a střešními terasami.", "cover": "media/video/kc-vrc-003b-poster", "video": "kc-vrc-003b" },
+    { "slug": "sportovni-areal-cernice", "type": "clanek", "date": "2026-09-23", "dateLabel": "23. 9. 2026", "title": "V Černicích otevřeli modernizovaný sportovní areál",
+      "perex": "Sportovní areál v ulici K Cihelnám nabízí fotbalové hřiště s umělým povrchem, atletickou rovinku a dvě víceúčelová hřiště. Město připravuje další etapu rozšíření.", "cover": "media/viz/kc-0035",
+      "source": { "label": "plzen.eu", "href": "https://plzen.eu/o-meste/aktuality/aktuality-z-mesta/v-cernicich-maji-moderni-sportoviste-rozsirovani-arealu-nekonci/" },
+      "verify": "Titulní obrázek je vizualizace projektu – nahradit fotografií sportoviště." }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "path": "ke-stazeni/", "section": "ke-stazeni/", "title": "Ke stažení",
+  "description": "Dokumenty ke stažení – soupis bytových jednotek, schéma areálu, standardy a financování K Cihelnám.",
+  "blocks": [
+    { "type": "PageHero", "eyebrow": "Dokumenty", "title": "Ke stažení", "lead": "Soupis jednotek, schéma areálu a další dokumenty projektu.", "crumbs": [{ "label": "Úvod", "href": "" }, { "label": "Ke stažení" }] },
+    { "type": "Downloads" }
+  ]
+}

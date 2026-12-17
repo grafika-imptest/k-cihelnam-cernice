@@ -1,0 +1,4739 @@
+{
+ "_meta": {
+  "source": "Prodejní listy projectstudio8, 10. 12. 2026 (prodejni_listy_2026-12.zip) + Soupis bytových jednotek 10. 12. 2026",
+  "generated": "2026-12-17",
+  "priceNote": "Ceny budou doplněny po předání ceníku klientem (nejdříve 5/2027). Stav prodeje: prodej zatím nebyl zahájen."
+ },
+ "units": [
+  {
+   "id": "BD1-01",
+   "slug": "bd1-byt-01",
+   "type": "byt",
+   "building": "BD1",
+   "number": 1,
+   "label": "Byt č. 01",
+   "code": "BD1-01",
+   "layout": "2+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 1,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.9,
+    "rooms": 49.2,
+    "structures": 1.7,
+    "total": 50.9,
+    "loggia": 6.2,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 6.2
+    }
+   ],
+   "cellar": {
+    "no": "0.17",
+    "area": 4.0
+   },
+   "parking": {
+    "no": "14"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.6
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.1
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 23.3
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-01.webp",
+    "sheet": "media/sheets/kc-BD1-01-1.webp",
+    "sheet2": "media/sheets/kc-BD1-01-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-01.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD1-02",
+   "slug": "bd1-byt-02",
+   "type": "byt",
+   "building": "BD1",
+   "number": 2,
+   "label": "Byt č. 02",
+   "code": "BD1-02",
+   "layout": "3+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 1,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 75.5,
+    "rooms": 72.8,
+    "structures": 2.6,
+    "total": 75.5,
+    "loggia": 8.9,
+    "terrace": 26.4,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 8.9
+    },
+    {
+     "name": "TERASA",
+     "area": 26.4
+    }
+   ],
+   "cellar": {
+    "no": "0.21",
+    "area": 4.5
+   },
+   "parking": {
+    "no": "9"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.4
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 26.0
+    },
+    {
+     "name": "POKOJ",
+     "area": 12.7
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.4
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-02.webp",
+    "sheet": "media/sheets/kc-BD1-02-1.webp",
+    "sheet2": "media/sheets/kc-BD1-02-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-02.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD1-03",
+   "slug": "bd1-byt-03",
+   "type": "byt",
+   "building": "BD1",
+   "number": 3,
+   "label": "Byt č. 03",
+   "code": "BD1-03",
+   "layout": "2+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 1,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 58.2,
+    "rooms": 56.2,
+    "structures": 2.0,
+    "total": 58.2,
+    "loggia": 10.5,
+    "terrace": 26.4,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 10.5
+    },
+    {
+     "name": "TERASA",
+     "area": 26.4
+    }
+   ],
+   "cellar": {
+    "no": "0.24",
+    "area": 5.4
+   },
+   "parking": {
+    "no": "11"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.9
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.3
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 27.3
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-03.webp",
+    "sheet": "media/sheets/kc-BD1-03-1.webp",
+    "sheet2": "media/sheets/kc-BD1-03-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-03.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD1-04",
+   "slug": "bd1-byt-04",
+   "type": "byt",
+   "building": "BD1",
+   "number": 4,
+   "label": "Byt č. 04",
+   "code": "BD1-04",
+   "layout": "1+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 1,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 43.6,
+    "rooms": 42.3,
+    "structures": 1.3,
+    "total": 43.6,
+    "loggia": 7.1,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 7.1
+    }
+   ],
+   "cellar": {
+    "no": "0.10",
+    "area": 5.1
+   },
+   "parking": {
+    "no": "17"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 5.6
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 6.2
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 30.5
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-04.webp",
+    "sheet": "media/sheets/kc-BD1-04-1.webp",
+    "sheet2": "media/sheets/kc-BD1-04-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-04.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD1-05",
+   "slug": "bd1-byt-05",
+   "type": "byt",
+   "building": "BD1",
+   "number": 5,
+   "label": "Byt č. 05",
+   "code": "BD1-05",
+   "layout": "1+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 2,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 43.6,
+    "rooms": 42.3,
+    "structures": 1.3,
+    "total": 43.6,
+    "loggia": 6.6,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 6.6
+    }
+   ],
+   "cellar": {
+    "no": "0.08",
+    "area": 3.6
+   },
+   "parking": {
+    "no": "1 (BD2)"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 5.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 30.5
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 6.2
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-05.webp",
+    "sheet": "media/sheets/kc-BD1-05-1.webp",
+    "sheet2": "media/sheets/kc-BD1-05-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-05.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD1-06",
+   "slug": "bd1-byt-06",
+   "type": "byt",
+   "building": "BD1",
+   "number": 6,
+   "label": "Byt č. 06",
+   "code": "BD1-06",
+   "layout": "2+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 2,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 58.2,
+    "rooms": 56.2,
+    "structures": 2.0,
+    "total": 58.2,
+    "loggia": 10.5,
+    "terrace": 39.6,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 10.5
+    },
+    {
+     "name": "TERASA",
+     "area": 39.6
+    }
+   ],
+   "cellar": {
+    "no": "0.03",
+    "area": 5.2
+   },
+   "parking": {
+    "no": "3"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.9
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.7
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 27.3
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.3
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-06.webp",
+    "sheet": "media/sheets/kc-BD1-06-1.webp",
+    "sheet2": "media/sheets/kc-BD1-06-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-06.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD1-07",
+   "slug": "bd1-byt-07",
+   "type": "byt",
+   "building": "BD1",
+   "number": 7,
+   "label": "Byt č. 07",
+   "code": "BD1-07",
+   "layout": "3+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 2,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 76.0,
+    "rooms": 73.1,
+    "structures": 2.7,
+    "total": 76.0,
+    "loggia": 8.5,
+    "terrace": 83.0,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 8.5
+    },
+    {
+     "name": "TERASA",
+     "area": 83.0
+    }
+   ],
+   "cellar": {
+    "no": "0.04",
+    "area": 5.2
+   },
+   "parking": {
+    "no": "4"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.4
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.4
+    },
+    {
+     "name": "POKOJ",
+     "area": 12.7
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 26.4
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.5
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-07.webp",
+    "sheet": "media/sheets/kc-BD1-07-1.webp",
+    "sheet2": "media/sheets/kc-BD1-07-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-07.pdf"
+   },
+   "verify": [
+    "Součet místností a svislých konstrukcí neodpovídá celkové ploše.",
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD1-08",
+   "slug": "bd1-byt-08",
+   "type": "byt",
+   "building": "BD1",
+   "number": 8,
+   "label": "Byt č. 08",
+   "code": "BD1-08",
+   "layout": "2+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 2,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 51.3,
+    "rooms": 49.7,
+    "structures": 1.6,
+    "total": 51.3,
+    "loggia": 6.4,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 6.4
+    }
+   ],
+   "cellar": {
+    "no": "0.05",
+    "area": 3.6
+   },
+   "parking": {
+    "no": "28 (BD2)"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 23.8
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.1
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-08.webp",
+    "sheet": "media/sheets/kc-BD1-08-1.webp",
+    "sheet2": "media/sheets/kc-BD1-08-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-08.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD1-09",
+   "slug": "bd1-byt-09",
+   "type": "byt",
+   "building": "BD1",
+   "number": 9,
+   "label": "Byt č. 09",
+   "code": "BD1-09",
+   "layout": "2+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 1,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.9,
+    "rooms": 49.2,
+    "structures": 2.1,
+    "total": 51.3,
+    "loggia": 6.2,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 6.2
+    }
+   ],
+   "cellar": {
+    "no": "0.18",
+    "area": 4.0
+   },
+   "parking": {
+    "no": "7"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.6
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.1
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 23.3
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-09.webp",
+    "sheet": "media/sheets/kc-BD1-09-1.webp",
+    "sheet2": "media/sheets/kc-BD1-09-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-09.pdf"
+   },
+   "verify": [
+    "Celková plocha v tabulce (51.3) neodpovídá titulku listu (50.9).",
+    "Součet místností a svislých konstrukcí neodpovídá celkové ploše."
+   ]
+  },
+  {
+   "id": "BD1-10",
+   "slug": "bd1-byt-10",
+   "type": "byt",
+   "building": "BD1",
+   "number": 10,
+   "label": "Byt č. 10",
+   "code": "BD1-10",
+   "layout": "3+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 1,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 75.5,
+    "rooms": 72.7,
+    "structures": 2.7,
+    "total": 75.5,
+    "loggia": 9.0,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.0
+    }
+   ],
+   "cellar": {
+    "no": "0.22",
+    "area": 5.6
+   },
+   "parking": {
+    "no": "10"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.4
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.5
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 26.0
+    },
+    {
+     "name": "POKOJ",
+     "area": 12.7
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.4
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-10.webp",
+    "sheet": "media/sheets/kc-BD1-10-1.webp",
+    "sheet2": "media/sheets/kc-BD1-10-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-10.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD1-11",
+   "slug": "bd1-byt-11",
+   "type": "byt",
+   "building": "BD1",
+   "number": 11,
+   "label": "Byt č. 11",
+   "code": "BD1-11",
+   "layout": "2+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 1,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 58.2,
+    "rooms": 56.5,
+    "structures": 1.7,
+    "total": 58.2,
+    "loggia": 10.3,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 10.3
+    }
+   ],
+   "cellar": {
+    "no": "0.20",
+    "area": 3.5
+   },
+   "parking": {
+    "no": "12"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.9
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 27.3
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-11.webp",
+    "sheet": "media/sheets/kc-BD1-11-1.webp",
+    "sheet2": "media/sheets/kc-BD1-11-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-11.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD1-12",
+   "slug": "bd1-byt-12",
+   "type": "byt",
+   "building": "BD1",
+   "number": 12,
+   "label": "Byt č. 12",
+   "code": "BD1-12",
+   "layout": "1+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 1,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 43.6,
+    "rooms": 42.4,
+    "structures": 1.1,
+    "total": 43.6,
+    "loggia": 6.4,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 6.4
+    }
+   ],
+   "cellar": {
+    "no": "0.11",
+    "area": 4.9
+   },
+   "parking": {
+    "no": "16"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 5.6
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 6.2
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 30.6
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-12.webp",
+    "sheet": "media/sheets/kc-BD1-12-1.webp",
+    "sheet2": "media/sheets/kc-BD1-12-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-12.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD1-13",
+   "slug": "bd1-byt-13",
+   "type": "byt",
+   "building": "BD1",
+   "number": 13,
+   "label": "Byt č. 13",
+   "code": "BD1-13",
+   "layout": "1+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 2,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 43.6,
+    "rooms": 42.3,
+    "structures": 1.3,
+    "total": 43.6,
+    "loggia": 6.6,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 6.6
+    }
+   ],
+   "cellar": {
+    "no": "0.09",
+    "area": 3.3
+   },
+   "parking": {
+    "no": "2 (BD2)"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 5.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 30.5
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 6.2
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-13.webp",
+    "sheet": "media/sheets/kc-BD1-13-1.webp",
+    "sheet2": "media/sheets/kc-BD1-13-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-13.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD1-14",
+   "slug": "bd1-byt-14",
+   "type": "byt",
+   "building": "BD1",
+   "number": 14,
+   "label": "Byt č. 14",
+   "code": "BD1-14",
+   "layout": "2+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 2,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 58.2,
+    "rooms": 56.2,
+    "structures": 2.0,
+    "total": 58.2,
+    "loggia": 10.3,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 10.3
+    }
+   ],
+   "cellar": {
+    "no": "0.02",
+    "area": 5.2
+   },
+   "parking": {
+    "no": "2"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.9
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.7
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 27.3
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.3
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-14.webp",
+    "sheet": "media/sheets/kc-BD1-14-1.webp",
+    "sheet2": "media/sheets/kc-BD1-14-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-14.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD1-15",
+   "slug": "bd1-byt-15",
+   "type": "byt",
+   "building": "BD1",
+   "number": 15,
+   "label": "Byt č. 15",
+   "code": "BD1-15",
+   "layout": "3+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 2,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 76.0,
+    "rooms": 73.5,
+    "structures": 2.4,
+    "total": 76.0,
+    "loggia": 8.3,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 8.3
+    }
+   ],
+   "cellar": {
+    "no": "0.15",
+    "area": 4.0
+   },
+   "parking": {
+    "no": "6"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.4
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.4
+    },
+    {
+     "name": "POKOJ",
+     "area": 12.7
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 26.8
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.5
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-15.webp",
+    "sheet": "media/sheets/kc-BD1-15-1.webp",
+    "sheet2": "media/sheets/kc-BD1-15-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-15.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD1-16",
+   "slug": "bd1-byt-16",
+   "type": "byt",
+   "building": "BD1",
+   "number": 16,
+   "label": "Byt č. 16",
+   "code": "BD1-16",
+   "layout": "2+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 2,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 51.3,
+    "rooms": 49.7,
+    "structures": 1.6,
+    "total": 51.3,
+    "loggia": 6.4,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 6.4
+    }
+   ],
+   "cellar": {
+    "no": "0.06",
+    "area": 3.6
+   },
+   "parking": {
+    "no": "27 (BD2)"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 23.8
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.1
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-16.webp",
+    "sheet": "media/sheets/kc-BD1-16-1.webp",
+    "sheet2": "media/sheets/kc-BD1-16-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-16.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD1-17",
+   "slug": "bd1-byt-17",
+   "type": "byt",
+   "building": "BD1",
+   "number": 17,
+   "label": "Byt č. 17",
+   "code": "BD1-17",
+   "layout": "2+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 1,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.9,
+    "rooms": 49.2,
+    "structures": 1.7,
+    "total": 50.9,
+    "loggia": 6.2,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 6.2
+    }
+   ],
+   "cellar": {
+    "no": "0.12",
+    "area": 3.2
+   },
+   "parking": {
+    "no": "15"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.6
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.1
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 23.3
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-17.webp",
+    "sheet": "media/sheets/kc-BD1-17-1.webp",
+    "sheet2": "media/sheets/kc-BD1-17-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-17.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD1-18",
+   "slug": "bd1-byt-18",
+   "type": "byt",
+   "building": "BD1",
+   "number": 18,
+   "label": "Byt č. 18",
+   "code": "BD1-18",
+   "layout": "3+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 1,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 75.5,
+    "rooms": 73.0,
+    "structures": 2.4,
+    "total": 75.5,
+    "loggia": 6.2,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 6.2
+    }
+   ],
+   "cellar": {
+    "no": "0.19",
+    "area": 4.0
+   },
+   "parking": {
+    "no": "8"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.4
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.5
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 26.0
+    },
+    {
+     "name": "POKOJ",
+     "area": 12.7
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-18.webp",
+    "sheet": "media/sheets/kc-BD1-18-1.webp",
+    "sheet2": "media/sheets/kc-BD1-18-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-18.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD1-19",
+   "slug": "bd1-byt-19",
+   "type": "byt",
+   "building": "BD1",
+   "number": 19,
+   "label": "Byt č. 19",
+   "code": "BD1-19",
+   "layout": "2+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 1,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 58.2,
+    "rooms": 56.2,
+    "structures": 2.0,
+    "total": 58.2,
+    "loggia": 10.3,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 10.3
+    }
+   ],
+   "cellar": {
+    "no": "0.23",
+    "area": 4.4
+   },
+   "parking": {
+    "no": "13"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.9
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.3
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 27.3
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-19.webp",
+    "sheet": "media/sheets/kc-BD1-19-1.webp",
+    "sheet2": "media/sheets/kc-BD1-19-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-19.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD1-20",
+   "slug": "bd1-byt-20",
+   "type": "byt",
+   "building": "BD1",
+   "number": 20,
+   "label": "Byt č. 20",
+   "code": "BD1-20",
+   "layout": "1+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 1,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 43.6,
+    "rooms": 42.3,
+    "structures": 1.3,
+    "total": 43.6,
+    "loggia": 7.0,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 7.0
+    }
+   ],
+   "cellar": {
+    "no": "0.16",
+    "area": 4.0
+   },
+   "parking": {
+    "no": "18"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 5.6
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 6.2
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 30.5
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-20.webp",
+    "sheet": "media/sheets/kc-BD1-20-1.webp",
+    "sheet2": "media/sheets/kc-BD1-20-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-20.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD1-21",
+   "slug": "bd1-byt-21",
+   "type": "byt",
+   "building": "BD1",
+   "number": 21,
+   "label": "Byt č. 21",
+   "code": "BD1-21",
+   "layout": "1+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 2,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 43.6,
+    "rooms": 42.5,
+    "structures": 1.1,
+    "total": 43.6,
+    "loggia": 6.6,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 6.6
+    }
+   ],
+   "cellar": {
+    "no": "0.13",
+    "area": 3.1
+   },
+   "parking": {
+    "no": "3 (BD2)"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 7.7
+    },
+    {
+     "name": "KOMORA",
+     "area": 2.2
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 26.4
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 6.2
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-21.webp",
+    "sheet": "media/sheets/kc-BD1-21-1.webp",
+    "sheet2": "media/sheets/kc-BD1-21-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-21.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD1-22",
+   "slug": "bd1-byt-22",
+   "type": "byt",
+   "building": "BD1",
+   "number": 22,
+   "label": "Byt č. 22",
+   "code": "BD1-22",
+   "layout": "2+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 2,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 58.2,
+    "rooms": 56.2,
+    "structures": 2.0,
+    "total": 58.2,
+    "loggia": 10.4,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 10.4
+    }
+   ],
+   "cellar": {
+    "no": "0.01",
+    "area": 4.1
+   },
+   "parking": {
+    "no": "1"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.9
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.7
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 27.3
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.3
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-22.webp",
+    "sheet": "media/sheets/kc-BD1-22-1.webp",
+    "sheet2": "media/sheets/kc-BD1-22-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-22.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD1-23",
+   "slug": "bd1-byt-23",
+   "type": "byt",
+   "building": "BD1",
+   "number": 23,
+   "label": "Byt č. 23",
+   "code": "BD1-23",
+   "layout": "3+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 2,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 76.0,
+    "rooms": 73.9,
+    "structures": 2.1,
+    "total": 76.0,
+    "loggia": 8.3,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 8.3
+    }
+   ],
+   "cellar": {
+    "no": "0.14",
+    "area": 4.0
+   },
+   "parking": {
+    "no": "5"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.4
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.7
+    },
+    {
+     "name": "POKOJ",
+     "area": 12.7
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 26.8
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.6
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-23.webp",
+    "sheet": "media/sheets/kc-BD1-23-1.webp",
+    "sheet2": "media/sheets/kc-BD1-23-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-23.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD1-24",
+   "slug": "bd1-byt-24",
+   "type": "byt",
+   "building": "BD1",
+   "number": 24,
+   "label": "Byt č. 24",
+   "code": "BD1-24",
+   "layout": "2+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 2,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 51.3,
+    "rooms": 49.7,
+    "structures": 1.6,
+    "total": 51.3,
+    "loggia": 6.4,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 6.4
+    }
+   ],
+   "cellar": {
+    "no": "0.07",
+    "area": 3.6
+   },
+   "parking": {
+    "no": "26 (BD2)"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 23.8
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.1
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD1-24.webp",
+    "sheet": "media/sheets/kc-BD1-24-1.webp",
+    "sheet2": "media/sheets/kc-BD1-24-2.webp",
+    "sheetPdf": "docs/units/kc-BD1-24.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD2-01",
+   "slug": "bd2-byt-01",
+   "type": "byt",
+   "building": "BD2",
+   "number": 1,
+   "label": "Byt č. 01",
+   "code": "BD2-01",
+   "layout": "2+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 3,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 48.9,
+    "structures": 1.3,
+    "total": 50.2,
+    "loggia": 7.3,
+    "terrace": 50.3,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 7.3
+    },
+    {
+     "name": "TERASA",
+     "area": 50.3
+    }
+   ],
+   "cellar": {
+    "no": "0.14",
+    "area": 4.3
+   },
+   "parking": {
+    "no": "22"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.5
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.5
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 21.6
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.3
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-01.webp",
+    "sheet": "media/sheets/kc-BD2-01-1.webp",
+    "sheet2": "media/sheets/kc-BD2-01-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-01.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD2-02",
+   "slug": "bd2-byt-02",
+   "type": "byt",
+   "building": "BD2",
+   "number": 2,
+   "label": "Byt č. 02",
+   "code": "BD2-02",
+   "layout": "3+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 3,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.5,
+    "structures": 2.1,
+    "total": 70.6,
+    "loggia": 9.3,
+    "terrace": 114.4,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.3
+    },
+    {
+     "name": "TERASA",
+     "area": 114.4
+    }
+   ],
+   "cellar": {
+    "no": "0.20",
+    "area": 3.0
+   },
+   "parking": {
+    "no": "24"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.4
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 24.7
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.3
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.8
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-02.webp",
+    "sheet": "media/sheets/kc-BD2-02-1.webp",
+    "sheet2": "media/sheets/kc-BD2-02-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-02.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD2-03",
+   "slug": "bd2-byt-03",
+   "type": "byt",
+   "building": "BD2",
+   "number": 3,
+   "label": "Byt č. 03",
+   "code": "BD2-03",
+   "layout": "2+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 3,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.0,
+    "rooms": 48.8,
+    "structures": 1.1,
+    "total": 50.0,
+    "loggia": 10.1,
+    "terrace": 83.9,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 10.1
+    },
+    {
+     "name": "TERASA",
+     "area": 83.9
+    }
+   ],
+   "cellar": {
+    "no": "0.13",
+    "area": 4.3
+   },
+   "parking": {
+    "no": "21"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.9
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.0
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 21.2
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-03.webp",
+    "sheet": "media/sheets/kc-BD2-03-1.webp",
+    "sheet2": "media/sheets/kc-BD2-03-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-03.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD2-04",
+   "slug": "bd2-byt-04",
+   "type": "byt",
+   "building": "BD2",
+   "number": 4,
+   "label": "Byt č. 04",
+   "code": "BD2-04",
+   "layout": "1+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 3,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 36.1,
+    "rooms": 35.6,
+    "structures": 0.5,
+    "total": 36.1,
+    "loggia": 2.6,
+    "terrace": 40.4,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 2.6
+    },
+    {
+     "name": "TERASA",
+     "area": 40.4
+    }
+   ],
+   "cellar": {
+    "no": "0.10",
+    "area": 2.9
+   },
+   "parking": {
+    "no": "8"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 5.4
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.7
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.5
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-04.webp",
+    "sheet": "media/sheets/kc-BD2-04-1.webp",
+    "sheet2": "media/sheets/kc-BD2-04-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-04.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD2-05",
+   "slug": "bd2-byt-05",
+   "type": "byt",
+   "building": "BD2",
+   "number": 5,
+   "label": "Byt č. 05",
+   "code": "BD2-05",
+   "layout": "1+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 4,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 36.1,
+    "rooms": 35.6,
+    "structures": 0.5,
+    "total": 36.1,
+    "loggia": 2.6,
+    "terrace": 39.7,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 2.6
+    },
+    {
+     "name": "TERASA",
+     "area": 39.7
+    }
+   ],
+   "cellar": {
+    "no": "0.05",
+    "area": 4.2
+   },
+   "parking": {
+    "no": "11"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 5.4
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.5
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-05.webp",
+    "sheet": "media/sheets/kc-BD2-05-1.webp",
+    "sheet2": "media/sheets/kc-BD2-05-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-05.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD2-06",
+   "slug": "bd2-byt-06",
+   "type": "byt",
+   "building": "BD2",
+   "number": 6,
+   "label": "Byt č. 06",
+   "code": "BD2-06",
+   "layout": "2+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 4,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.0,
+    "rooms": 48.8,
+    "structures": 1.1,
+    "total": 50.0,
+    "loggia": 10.1,
+    "terrace": 82.8,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 10.1
+    },
+    {
+     "name": "TERASA",
+     "area": 82.8
+    }
+   ],
+   "cellar": {
+    "no": "0.11",
+    "area": 4.3
+   },
+   "parking": {
+    "no": "19"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.9
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.7
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 21.2
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.0
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-06.webp",
+    "sheet": "media/sheets/kc-BD2-06-1.webp",
+    "sheet2": "media/sheets/kc-BD2-06-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-06.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD2-07",
+   "slug": "bd2-byt-07",
+   "type": "byt",
+   "building": "BD2",
+   "number": 7,
+   "label": "Byt č. 07",
+   "code": "BD2-07",
+   "layout": "3+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 4,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.4,
+    "structures": 2.2,
+    "total": 70.6,
+    "loggia": 9.3,
+    "terrace": 31.4,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.3
+    },
+    {
+     "name": "TERASA",
+     "area": 31.4
+    }
+   ],
+   "cellar": {
+    "no": "0.06",
+    "area": 4.1
+   },
+   "parking": {
+    "no": "14"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.4
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.8
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.3
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 24.7
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.5
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-07.webp",
+    "sheet": "media/sheets/kc-BD2-07-1.webp",
+    "sheet2": "media/sheets/kc-BD2-07-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-07.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD2-08",
+   "slug": "bd2-byt-08",
+   "type": "byt",
+   "building": "BD2",
+   "number": 8,
+   "label": "Byt č. 08",
+   "code": "BD2-08",
+   "layout": "2+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 4,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 48.6,
+    "structures": 1.6,
+    "total": 50.2,
+    "loggia": 7.2,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 7.2
+    }
+   ],
+   "cellar": {
+    "no": "0.01",
+    "area": 3.0
+   },
+   "parking": {
+    "no": "16"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.5
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.0
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 21.6
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.5
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-08.webp",
+    "sheet": "media/sheets/kc-BD2-08-1.webp",
+    "sheet2": "media/sheets/kc-BD2-08-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-08.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD2-09",
+   "slug": "bd2-byt-09",
+   "type": "byt",
+   "building": "BD2",
+   "number": 9,
+   "label": "Byt č. 09",
+   "code": "BD2-09",
+   "layout": "2+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 3,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 49.0,
+    "structures": 1.2,
+    "total": 50.2,
+    "loggia": 7.2,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 7.2
+    }
+   ],
+   "cellar": {
+    "no": "0.21",
+    "area": 3.4
+   },
+   "parking": {
+    "no": "5"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.5
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.5
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 22.0
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.0
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-09.webp",
+    "sheet": "media/sheets/kc-BD2-09-1.webp",
+    "sheet2": "media/sheets/kc-BD2-09-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-09.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD2-10",
+   "slug": "bd2-byt-10",
+   "type": "byt",
+   "building": "BD2",
+   "number": 10,
+   "label": "Byt č. 10",
+   "code": "BD2-10",
+   "layout": "3+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 3,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 69.0,
+    "structures": 1.5,
+    "total": 70.6,
+    "loggia": 9.1,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.1
+    }
+   ],
+   "cellar": {
+    "no": "0.19",
+    "area": 3.0
+   },
+   "parking": {
+    "no": "23"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.4
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.5
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 24.7
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.6
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.1
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-10.webp",
+    "sheet": "media/sheets/kc-BD2-10-1.webp",
+    "sheet2": "media/sheets/kc-BD2-10-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-10.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD2-11",
+   "slug": "bd2-byt-11",
+   "type": "byt",
+   "building": "BD2",
+   "number": 11,
+   "label": "Byt č. 11",
+   "code": "BD2-11",
+   "layout": "2+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 3,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.0,
+    "rooms": 49.1,
+    "structures": 0.8,
+    "total": 50.0,
+    "loggia": 9.9,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.9
+    }
+   ],
+   "cellar": {
+    "no": "0.18",
+    "area": 3.2
+   },
+   "parking": {
+    "no": "6"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.9
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.0
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 21.5
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-11.webp",
+    "sheet": "media/sheets/kc-BD2-11-1.webp",
+    "sheet2": "media/sheets/kc-BD2-11-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-11.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD2-12",
+   "slug": "bd2-byt-12",
+   "type": "byt",
+   "building": "BD2",
+   "number": 12,
+   "label": "Byt č. 12",
+   "code": "BD2-12",
+   "layout": "1+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 3,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 36.1,
+    "rooms": 35.6,
+    "structures": 0.5,
+    "total": 36.1,
+    "loggia": 5.1,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 5.1
+    }
+   ],
+   "cellar": {
+    "no": "0.17",
+    "area": 4.0
+   },
+   "parking": {
+    "no": "9"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 5.4
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.7
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.5
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-12.webp",
+    "sheet": "media/sheets/kc-BD2-12-1.webp",
+    "sheet2": "media/sheets/kc-BD2-12-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-12.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD2-13",
+   "slug": "bd2-byt-13",
+   "type": "byt",
+   "building": "BD2",
+   "number": 13,
+   "label": "Byt č. 13",
+   "code": "BD2-13",
+   "layout": "1+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 4,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 36.1,
+    "rooms": 35.6,
+    "structures": 0.5,
+    "total": 36.1,
+    "loggia": 5.1,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 5.1
+    }
+   ],
+   "cellar": {
+    "no": "0.07",
+    "area": 4.1
+   },
+   "parking": {
+    "no": "10"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 5.4
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.5
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-13.webp",
+    "sheet": "media/sheets/kc-BD2-13-1.webp",
+    "sheet2": "media/sheets/kc-BD2-13-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-13.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD2-14",
+   "slug": "bd2-byt-14",
+   "type": "byt",
+   "building": "BD2",
+   "number": 14,
+   "label": "Byt č. 14",
+   "code": "BD2-14",
+   "layout": "2+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 4,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.0,
+    "rooms": 48.6,
+    "structures": 1.4,
+    "total": 50.0,
+    "loggia": 9.9,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.9
+    }
+   ],
+   "cellar": {
+    "no": "0.12",
+    "area": 4.3
+   },
+   "parking": {
+    "no": "20"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 10.0
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.7
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 21.2
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-14.webp",
+    "sheet": "media/sheets/kc-BD2-14-1.webp",
+    "sheet2": "media/sheets/kc-BD2-14-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-14.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD2-15",
+   "slug": "bd2-byt-15",
+   "type": "byt",
+   "building": "BD2",
+   "number": 15,
+   "label": "Byt č. 15",
+   "code": "BD2-15",
+   "layout": "3+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 4,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.4,
+    "structures": 2.1,
+    "total": 70.6,
+    "loggia": 9.1,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.1
+    }
+   ],
+   "cellar": {
+    "no": "0.02",
+    "area": 3.0
+   },
+   "parking": {
+    "no": "15"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.4
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.1
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.3
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 24.4
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.5
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-15.webp",
+    "sheet": "media/sheets/kc-BD2-15-1.webp",
+    "sheet2": "media/sheets/kc-BD2-15-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-15.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD2-16",
+   "slug": "bd2-byt-16",
+   "type": "byt",
+   "building": "BD2",
+   "number": 16,
+   "label": "Byt č. 16",
+   "code": "BD2-16",
+   "layout": "2+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 4,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 48.9,
+    "structures": 1.2,
+    "total": 50.2,
+    "loggia": 7.2,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 7.2
+    }
+   ],
+   "cellar": {
+    "no": "0.03",
+    "area": 3.4
+   },
+   "parking": {
+    "no": "17"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.5
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.3
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 21.6
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.5
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-16.webp",
+    "sheet": "media/sheets/kc-BD2-16-1.webp",
+    "sheet2": "media/sheets/kc-BD2-16-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-16.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD2-17",
+   "slug": "bd2-byt-17",
+   "type": "byt",
+   "building": "BD2",
+   "number": 17,
+   "label": "Byt č. 17",
+   "code": "BD2-17",
+   "layout": "2+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 3,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 48.8,
+    "structures": 1.4,
+    "total": 50.2,
+    "loggia": 7.2,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 7.2
+    }
+   ],
+   "cellar": {
+    "no": "0.15",
+    "area": 4.1
+   },
+   "parking": {
+    "no": "7"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.5
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.5
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 21.8
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.0
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-17.webp",
+    "sheet": "media/sheets/kc-BD2-17-1.webp",
+    "sheet2": "media/sheets/kc-BD2-17-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-17.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD2-18",
+   "slug": "bd2-byt-18",
+   "type": "byt",
+   "building": "BD2",
+   "number": 18,
+   "label": "Byt č. 18",
+   "code": "BD2-18",
+   "layout": "3+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 3,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.3,
+    "structures": 2.2,
+    "total": 70.6,
+    "loggia": 9.1,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.1
+    }
+   ],
+   "cellar": {
+    "no": "0.22",
+    "area": 3.8
+   },
+   "parking": {
+    "no": "25"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.4
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.5
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 24.4
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.3
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.0
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-18.webp",
+    "sheet": "media/sheets/kc-BD2-18-1.webp",
+    "sheet2": "media/sheets/kc-BD2-18-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-18.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD2-19",
+   "slug": "bd2-byt-19",
+   "type": "byt",
+   "building": "BD2",
+   "number": 19,
+   "label": "Byt č. 19",
+   "code": "BD2-19",
+   "layout": "4+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 3,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 87.1,
+    "rooms": 84.5,
+    "structures": 2.5,
+    "total": 87.1,
+    "loggia": 15.0,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE 1",
+     "area": 9.9
+    },
+    {
+     "name": "LODŽIE 2",
+     "area": 5.1
+    }
+   ],
+   "cellar": {
+    "no": "0.16",
+    "area": 3.5
+   },
+   "parking": {
+    "no": "4"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 8.7
+    },
+    {
+     "name": "WC",
+     "area": 2.7
+    },
+    {
+     "name": "KOMORA",
+     "area": 2.9
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 30.3
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 5.2
+    },
+    {
+     "name": "POKOJ 1",
+     "area": 9.4
+    },
+    {
+     "name": "POKOJ 2",
+     "area": 12.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-19.webp",
+    "sheet": "media/sheets/kc-BD2-19-1.webp",
+    "sheet2": "media/sheets/kc-BD2-19-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-19.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD2-20",
+   "slug": "bd2-byt-20",
+   "type": "byt",
+   "building": "BD2",
+   "number": 20,
+   "label": "Byt č. 20",
+   "code": "BD2-20",
+   "layout": "4+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 4,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 87.3,
+    "rooms": 83.5,
+    "structures": 3.8,
+    "total": 87.3,
+    "loggia": 15.0,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE 1",
+     "area": 9.9
+    },
+    {
+     "name": "LODŽIE 2",
+     "area": 5.1
+    }
+   ],
+   "cellar": {
+    "no": "0.08",
+    "area": 3.4
+   },
+   "parking": {
+    "no": "13"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 8.5
+    },
+    {
+     "name": "POKOJ 1",
+     "area": 12.7
+    },
+    {
+     "name": "POKOJ 2",
+     "area": 9.4
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.7
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 29.8
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.8
+    },
+    {
+     "name": "KOMORA",
+     "area": 2.9
+    },
+    {
+     "name": "WC",
+     "area": 2.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-20.webp",
+    "sheet": "media/sheets/kc-BD2-20-1.webp",
+    "sheet2": "media/sheets/kc-BD2-20-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-20.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD2-21",
+   "slug": "bd2-byt-21",
+   "type": "byt",
+   "building": "BD2",
+   "number": 21,
+   "label": "Byt č. 21",
+   "code": "BD2-21",
+   "layout": "3+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 4,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.5,
+    "structures": 3.8,
+    "total": 70.6,
+    "loggia": 9.1,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.1
+    }
+   ],
+   "cellar": {
+    "no": "0.04",
+    "area": 3.4
+   },
+   "parking": {
+    "no": "18"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.4
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.8
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.3
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 24.7
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.6
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-21.webp",
+    "sheet": "media/sheets/kc-BD2-21-1.webp",
+    "sheet2": "media/sheets/kc-BD2-21-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-21.pdf"
+   },
+   "verify": [
+    "Součet místností a svislých konstrukcí neodpovídá celkové ploše."
+   ]
+  },
+  {
+   "id": "BD2-22",
+   "slug": "bd2-byt-22",
+   "type": "byt",
+   "building": "BD2",
+   "number": 22,
+   "label": "Byt č. 22",
+   "code": "BD2-22",
+   "layout": "2+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 4,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 48.9,
+    "structures": 1.3,
+    "total": 50.2,
+    "loggia": 7.2,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 7.2
+    }
+   ],
+   "cellar": {
+    "no": "0.09",
+    "area": 2.7
+   },
+   "parking": {
+    "no": "12"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 9.5
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.0
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 21.9
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.5
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD2-22.webp",
+    "sheet": "media/sheets/kc-BD2-22-1.webp",
+    "sheet2": "media/sheets/kc-BD2-22-2.webp",
+    "sheetPdf": "docs/units/kc-BD2-22.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD3-01",
+   "slug": "bd3-byt-01",
+   "type": "byt",
+   "building": "BD3",
+   "number": 1,
+   "label": "Byt č. 01",
+   "code": "BD3-01",
+   "layout": "2+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 5,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 49.3,
+    "structures": 0.9,
+    "total": 50.2,
+    "loggia": 8.0,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 8.0
+    }
+   ],
+   "cellar": {
+    "no": "0.19",
+    "area": 3.6
+   },
+   "parking": {
+    "no": "18"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 8.9
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 3.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 22.2
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.6
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-01.webp",
+    "sheet": "media/sheets/kc-BD3-01-1.webp",
+    "sheet2": "media/sheets/kc-BD3-01-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-01.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD3-02",
+   "slug": "bd3-byt-02",
+   "type": "byt",
+   "building": "BD3",
+   "number": 2,
+   "label": "Byt č. 02",
+   "code": "BD3-02",
+   "layout": "3+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 5,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.5,
+    "structures": 2.1,
+    "total": 70.6,
+    "loggia": 9.3,
+    "terrace": 31.4,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.3
+    },
+    {
+     "name": "TERASA",
+     "area": 31.4
+    }
+   ],
+   "cellar": {
+    "no": "0.17",
+    "area": 5.7
+   },
+   "parking": {
+    "no": "14"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.2
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.0
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.3
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.1
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-02.webp",
+    "sheet": "media/sheets/kc-BD3-02-1.webp",
+    "sheet2": "media/sheets/kc-BD3-02-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-02.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD3-03",
+   "slug": "bd3-byt-03",
+   "type": "byt",
+   "building": "BD3",
+   "number": 3,
+   "label": "Byt č. 03",
+   "code": "BD3-03",
+   "layout": "3+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 5,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.8,
+    "structures": 1.8,
+    "total": 70.6,
+    "loggia": 9.3,
+    "terrace": 113.1,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.3
+    },
+    {
+     "name": "TERASA",
+     "area": 113.1
+    }
+   ],
+   "cellar": {
+    "no": "0.16",
+    "area": 7.5
+   },
+   "parking": {
+    "no": "16"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.2
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.8
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.3
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-03.webp",
+    "sheet": "media/sheets/kc-BD3-03-1.webp",
+    "sheet2": "media/sheets/kc-BD3-03-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-03.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD3-04",
+   "slug": "bd3-byt-04",
+   "type": "byt",
+   "building": "BD3",
+   "number": 4,
+   "label": "Byt č. 04",
+   "code": "BD3-04",
+   "layout": "2+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 5,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 48.7,
+    "structures": 1.4,
+    "total": 50.2,
+    "loggia": 7.9,
+    "terrace": 55.1,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 7.9
+    },
+    {
+     "name": "TERASA",
+     "area": 55.1
+    }
+   ],
+   "cellar": {
+    "no": "0.13",
+    "area": 4.2
+   },
+   "parking": {
+    "no": "9"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 8.9
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.3
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 21.9
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 3.6
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-04.webp",
+    "sheet": "media/sheets/kc-BD3-04-1.webp",
+    "sheet2": "media/sheets/kc-BD3-04-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-04.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD3-05",
+   "slug": "bd3-byt-05",
+   "type": "byt",
+   "building": "BD3",
+   "number": 5,
+   "label": "Byt č. 05",
+   "code": "BD3-05",
+   "layout": "2+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 6,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 48.7,
+    "structures": 1.4,
+    "total": 50.2,
+    "loggia": 8.1,
+    "terrace": 55.1,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 8.1
+    },
+    {
+     "name": "TERASA",
+     "area": 55.1
+    }
+   ],
+   "cellar": {
+    "no": "0.08",
+    "area": 4.2
+   },
+   "parking": {
+    "no": "4"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 8.9
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 3.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 21.9
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.3
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-05.webp",
+    "sheet": "media/sheets/kc-BD3-05-1.webp",
+    "sheet2": "media/sheets/kc-BD3-05-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-05.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD3-06",
+   "slug": "bd3-byt-06",
+   "type": "byt",
+   "building": "BD3",
+   "number": 6,
+   "label": "Byt č. 06",
+   "code": "BD3-06",
+   "layout": "3+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 6,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.8,
+    "structures": 1.8,
+    "total": 70.6,
+    "loggia": 9.3,
+    "terrace": 113.1,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.3
+    },
+    {
+     "name": "TERASA",
+     "area": 113.1
+    }
+   ],
+   "cellar": {
+    "no": "0.06",
+    "area": 5.6
+   },
+   "parking": {
+    "no": "23"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.2
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.3
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.6
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.8
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-06.webp",
+    "sheet": "media/sheets/kc-BD3-06-1.webp",
+    "sheet2": "media/sheets/kc-BD3-06-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-06.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD3-07",
+   "slug": "bd3-byt-07",
+   "type": "byt",
+   "building": "BD3",
+   "number": 7,
+   "label": "Byt č. 07",
+   "code": "BD3-07",
+   "layout": "3+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 6,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.5,
+    "structures": 2.1,
+    "total": 70.6,
+    "loggia": 9.3,
+    "terrace": 31.4,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.3
+    },
+    {
+     "name": "TERASA",
+     "area": 31.4
+    }
+   ],
+   "cellar": {
+    "no": "0.04",
+    "area": 4.2
+   },
+   "parking": {
+    "no": "25"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.2
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.1
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.3
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.0
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-07.webp",
+    "sheet": "media/sheets/kc-BD3-07-1.webp",
+    "sheet2": "media/sheets/kc-BD3-07-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-07.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD3-08",
+   "slug": "bd3-byt-08",
+   "type": "byt",
+   "building": "BD3",
+   "number": 8,
+   "label": "Byt č. 08",
+   "code": "BD3-08",
+   "layout": "2+kk",
+   "floor": "1.NP",
+   "floorOrder": 1,
+   "entrance": 6,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 49.3,
+    "structures": 0.9,
+    "total": 50.2,
+    "loggia": 8.0,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 8.0
+    }
+   ],
+   "cellar": {
+    "no": "0.02",
+    "area": 4.1
+   },
+   "parking": {
+    "no": "1"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 8.9
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 22.2
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 3.6
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-08.webp",
+    "sheet": "media/sheets/kc-BD3-08-1.webp",
+    "sheet2": "media/sheets/kc-BD3-08-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-08.pdf"
+   },
+   "verify": [
+    "Marketingový podklad uvádí u bytů v 1. NP vlastní oplocenou zahradu – prodejní list uvádí jen terasu, plocha zahrady chybí."
+   ]
+  },
+  {
+   "id": "BD3-09",
+   "slug": "bd3-byt-09",
+   "type": "byt",
+   "building": "BD3",
+   "number": 9,
+   "label": "Byt č. 09",
+   "code": "BD3-09",
+   "layout": "2+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 5,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 49.0,
+    "structures": 1.1,
+    "total": 50.2,
+    "loggia": 8.0,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 8.0
+    }
+   ],
+   "cellar": {
+    "no": "0.18",
+    "area": 5.0
+   },
+   "parking": {
+    "no": "19"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 8.9
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 3.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 22.2
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.3
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-09.webp",
+    "sheet": "media/sheets/kc-BD3-09-1.webp",
+    "sheet2": "media/sheets/kc-BD3-09-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-09.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD3-10",
+   "slug": "bd3-byt-10",
+   "type": "byt",
+   "building": "BD3",
+   "number": 10,
+   "label": "Byt č. 10",
+   "code": "BD3-10",
+   "layout": "3+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 5,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.8,
+    "structures": 1.8,
+    "total": 70.6,
+    "loggia": 9.1,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.1
+    }
+   ],
+   "cellar": {
+    "no": "0.21",
+    "area": 3.6
+   },
+   "parking": {
+    "no": "12"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.2
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.3
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.3
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.1
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-10.webp",
+    "sheet": "media/sheets/kc-BD3-10-1.webp",
+    "sheet2": "media/sheets/kc-BD3-10-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-10.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD3-11",
+   "slug": "bd3-byt-11",
+   "type": "byt",
+   "building": "BD3",
+   "number": 11,
+   "label": "Byt č. 11",
+   "code": "BD3-11",
+   "layout": "3+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 5,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.2,
+    "structures": 2.3,
+    "total": 70.6,
+    "loggia": 9.1,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.1
+    }
+   ],
+   "cellar": {
+    "no": "0.22",
+    "area": 3.9
+   },
+   "parking": {
+    "no": "17"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.2
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.8
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.3
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.0
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-11.webp",
+    "sheet": "media/sheets/kc-BD3-11-1.webp",
+    "sheet2": "media/sheets/kc-BD3-11-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-11.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD3-12",
+   "slug": "bd3-byt-12",
+   "type": "byt",
+   "building": "BD3",
+   "number": 12,
+   "label": "Byt č. 12",
+   "code": "BD3-12",
+   "layout": "2+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 5,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 49.3,
+    "structures": 0.8,
+    "total": 50.2,
+    "loggia": 8.0,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 8.0
+    }
+   ],
+   "cellar": {
+    "no": "0.12",
+    "area": 4.2
+   },
+   "parking": {
+    "no": "8"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 8.9
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 22.2
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 3.6
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-12.webp",
+    "sheet": "media/sheets/kc-BD3-12-1.webp",
+    "sheet2": "media/sheets/kc-BD3-12-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-12.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD3-13",
+   "slug": "bd3-byt-13",
+   "type": "byt",
+   "building": "BD3",
+   "number": 13,
+   "label": "Byt č. 13",
+   "code": "BD3-13",
+   "layout": "2+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 6,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 49.3,
+    "structures": 0.8,
+    "total": 50.2,
+    "loggia": 8.0,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 8.0
+    }
+   ],
+   "cellar": {
+    "no": "0.11",
+    "area": 4.2
+   },
+   "parking": {
+    "no": "7"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 8.9
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 3.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 22.2
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.6
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-13.webp",
+    "sheet": "media/sheets/kc-BD3-13-1.webp",
+    "sheet2": "media/sheets/kc-BD3-13-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-13.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD3-14",
+   "slug": "bd3-byt-14",
+   "type": "byt",
+   "building": "BD3",
+   "number": 14,
+   "label": "Byt č. 14",
+   "code": "BD3-14",
+   "layout": "3+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 6,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.2,
+    "structures": 2.4,
+    "total": 70.6,
+    "loggia": 9.1,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.1
+    }
+   ],
+   "cellar": {
+    "no": "0.05",
+    "area": 3.1
+   },
+   "parking": {
+    "no": "24"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.2
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.0
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.3
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.8
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-14.webp",
+    "sheet": "media/sheets/kc-BD3-14-1.webp",
+    "sheet2": "media/sheets/kc-BD3-14-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-14.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD3-15",
+   "slug": "bd3-byt-15",
+   "type": "byt",
+   "building": "BD3",
+   "number": 15,
+   "label": "Byt č. 15",
+   "code": "BD3-15",
+   "layout": "3+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 6,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.8,
+    "structures": 1.8,
+    "total": 70.6,
+    "loggia": 9.1,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.1
+    }
+   ],
+   "cellar": {
+    "no": "0.01",
+    "area": 7.0
+   },
+   "parking": {
+    "no": "27"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.2
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.1
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.3
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.3
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-15.webp",
+    "sheet": "media/sheets/kc-BD3-15-1.webp",
+    "sheet2": "media/sheets/kc-BD3-15-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-15.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD3-16",
+   "slug": "bd3-byt-16",
+   "type": "byt",
+   "building": "BD3",
+   "number": 16,
+   "label": "Byt č. 16",
+   "code": "BD3-16",
+   "layout": "2+kk",
+   "floor": "2.NP",
+   "floorOrder": 2,
+   "entrance": 6,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 49.0,
+    "structures": 1.1,
+    "total": 50.2,
+    "loggia": 8.0,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 8.0
+    }
+   ],
+   "cellar": {
+    "no": "0.24",
+    "area": 5.8
+   },
+   "parking": {
+    "no": "28"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 8.9
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.3
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 22.2
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 3.6
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-16.webp",
+    "sheet": "media/sheets/kc-BD3-16-1.webp",
+    "sheet2": "media/sheets/kc-BD3-16-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-16.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD3-17",
+   "slug": "bd3-byt-17",
+   "type": "byt",
+   "building": "BD3",
+   "number": 17,
+   "label": "Byt č. 17",
+   "code": "BD3-17",
+   "layout": "2+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 5,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 49.3,
+    "structures": 0.8,
+    "total": 50.2,
+    "loggia": 8.0,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 8.0
+    }
+   ],
+   "cellar": {
+    "no": "0.20",
+    "area": 3.6
+   },
+   "parking": {
+    "no": "13"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 8.9
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 3.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 22.2
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.6
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-17.webp",
+    "sheet": "media/sheets/kc-BD3-17-1.webp",
+    "sheet2": "media/sheets/kc-BD3-17-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-17.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD3-18",
+   "slug": "bd3-byt-18",
+   "type": "byt",
+   "building": "BD3",
+   "number": 18,
+   "label": "Byt č. 18",
+   "code": "BD3-18",
+   "layout": "3+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 5,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.2,
+    "structures": 2.4,
+    "total": 70.6,
+    "loggia": 9.1,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.1
+    }
+   ],
+   "cellar": {
+    "no": "0.23",
+    "area": 6.0
+   },
+   "parking": {
+    "no": "11"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.2
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.0
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.3
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.8
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-18.webp",
+    "sheet": "media/sheets/kc-BD3-18-1.webp",
+    "sheet2": "media/sheets/kc-BD3-18-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-18.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD3-19",
+   "slug": "bd3-byt-19",
+   "type": "byt",
+   "building": "BD3",
+   "number": 19,
+   "label": "Byt č. 19",
+   "code": "BD3-19",
+   "layout": "3+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 5,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.8,
+    "structures": 1.8,
+    "total": 70.6,
+    "loggia": 9.1,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.1
+    }
+   ],
+   "cellar": {
+    "no": "0.14",
+    "area": 4.2
+   },
+   "parking": {
+    "no": "10"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.2
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.1
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.3
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.3
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-19.webp",
+    "sheet": "media/sheets/kc-BD3-19-1.webp",
+    "sheet2": "media/sheets/kc-BD3-19-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-19.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD3-20",
+   "slug": "bd3-byt-20",
+   "type": "byt",
+   "building": "BD3",
+   "number": 20,
+   "label": "Byt č. 20",
+   "code": "BD3-20",
+   "layout": "2+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 5,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 48.7,
+    "structures": 1.2,
+    "total": 50.2,
+    "loggia": 8.0,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 8.0
+    }
+   ],
+   "cellar": {
+    "no": "0.15",
+    "area": 4.2
+   },
+   "parking": {
+    "no": "15"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 8.9
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.3
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 21.9
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 3.6
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-20.webp",
+    "sheet": "media/sheets/kc-BD3-20-1.webp",
+    "sheet2": "media/sheets/kc-BD3-20-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-20.pdf"
+   },
+   "verify": [
+    "Součet místností a svislých konstrukcí neodpovídá celkové ploše."
+   ]
+  },
+  {
+   "id": "BD3-21",
+   "slug": "bd3-byt-21",
+   "type": "byt",
+   "building": "BD3",
+   "number": 21,
+   "label": "Byt č. 21",
+   "code": "BD3-21",
+   "layout": "2+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 6,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 48.7,
+    "structures": 1.4,
+    "total": 50.2,
+    "loggia": 8.0,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 8.0
+    }
+   ],
+   "cellar": {
+    "no": "0.09",
+    "area": 4.2
+   },
+   "parking": {
+    "no": "5"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 8.9
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 3.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 21.9
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.3
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-21.webp",
+    "sheet": "media/sheets/kc-BD3-21-1.webp",
+    "sheet2": "media/sheets/kc-BD3-21-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-21.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD3-22",
+   "slug": "bd3-byt-22",
+   "type": "byt",
+   "building": "BD3",
+   "number": 22,
+   "label": "Byt č. 22",
+   "code": "BD3-22",
+   "layout": "3+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 6,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.8,
+    "structures": 1.8,
+    "total": 70.6,
+    "loggia": 9.2,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.2
+    }
+   ],
+   "cellar": {
+    "no": "0.07",
+    "area": 4.2
+   },
+   "parking": {
+    "no": "3"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.2
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.3
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.3
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 13.1
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-22.webp",
+    "sheet": "media/sheets/kc-BD3-22-1.webp",
+    "sheet2": "media/sheets/kc-BD3-22-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-22.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD3-23",
+   "slug": "bd3-byt-23",
+   "type": "byt",
+   "building": "BD3",
+   "number": 23,
+   "label": "Byt č. 23",
+   "code": "BD3-23",
+   "layout": "3+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 6,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 70.6,
+    "rooms": 68.2,
+    "structures": 2.4,
+    "total": 70.6,
+    "loggia": 9.2,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 9.2
+    }
+   ],
+   "cellar": {
+    "no": "0.03",
+    "area": 4.1
+   },
+   "parking": {
+    "no": "2"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 13.2
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 12.8
+    },
+    {
+     "name": "POKOJ",
+     "area": 11.3
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 25.0
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 4.2
+    },
+    {
+     "name": "WC",
+     "area": 1.7
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-23.webp",
+    "sheet": "media/sheets/kc-BD3-23-1.webp",
+    "sheet2": "media/sheets/kc-BD3-23-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-23.pdf"
+   },
+   "verify": []
+  },
+  {
+   "id": "BD3-24",
+   "slug": "bd3-byt-24",
+   "type": "byt",
+   "building": "BD3",
+   "number": 24,
+   "label": "Byt č. 24",
+   "code": "BD3-24",
+   "layout": "2+kk",
+   "floor": "3.NP",
+   "floorOrder": 3,
+   "entrance": 6,
+   "orientation": null,
+   "status": "pripravujeme",
+   "price": null,
+   "areas": {
+    "floor": 50.2,
+    "rooms": 49.3,
+    "structures": 0.8,
+    "total": 50.2,
+    "loggia": 8.0,
+    "terrace": null,
+    "garden": null
+   },
+   "outdoor": [
+    {
+     "name": "LODŽIE",
+     "area": 8.0
+    }
+   ],
+   "cellar": {
+    "no": "0.10",
+    "area": 4.2
+   },
+   "parking": {
+    "no": "6"
+   },
+   "rooms": [
+    {
+     "name": "CHODBA",
+     "area": 8.9
+    },
+    {
+     "name": "LOŽNICE",
+     "area": 14.6
+    },
+    {
+     "name": "OBÝVACÍ POKOJ + KK",
+     "area": 22.2
+    },
+    {
+     "name": "KOUPELNA",
+     "area": 3.6
+    }
+   ],
+   "media": {
+    "plan": "media/plans/kc-BD3-24.webp",
+    "sheet": "media/sheets/kc-BD3-24-1.webp",
+    "sheet2": "media/sheets/kc-BD3-24-2.webp",
+    "sheetPdf": "docs/units/kc-BD3-24.pdf"
+   },
+   "verify": []
+  }
+ ]
+}

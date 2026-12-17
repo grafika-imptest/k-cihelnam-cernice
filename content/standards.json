@@ -1,0 +1,18 @@
+{
+  "_meta": { "note": "Standardy zatím klient nedodal. Níže jen to, co uvádí marketingový podklad (kap. 12) – vše k potvrzení finálními standardy." },
+  "known": [
+    { "id": "konstrukce", "icon": "build", "title": "Dům a technologie", "lines": ["osobní výtah v každém domě", "centrální vytápění – sestava plynových kotlů", "ohřev teplé vody v zásobníku v technické místnosti"] },
+    { "id": "okna", "icon": "layers", "title": "Okna", "lines": ["plastová okna s izolačním trojsklem"], "verify": "profil, součinitel prostupu tepla a barevnost" },
+    { "id": "vzduchotechnika", "icon": "fan", "title": "Větrání", "lines": ["nucené větrání v koupelnách a WC", "odtah digestoří dle projektové dokumentace"], "verify": "rekuperace není navržena – neuvádět" },
+    { "id": "slaboproud", "icon": "wifi", "title": "Připojení", "lines": ["optická datová infrastruktura FTTH", "možnost optické zásuvky přímo v bytě"] },
+    { "id": "venkovni-upravy", "icon": "garden", "title": "Venkovní úpravy", "lines": ["vegetační souvrství plochých střech", "společné pobytové terasy nad vstupy", "vnitroblok s lavičkami a herní plochou"] }
+  ],
+  "pending": [
+    { "icon": "layers", "title": "Podlahy a povrchy" },
+    { "icon": "bath", "title": "Koupelny a sanita" },
+    { "icon": "door", "title": "Vstupní a interiérové dveře" },
+    { "icon": "plug", "title": "Elektroinstalace" },
+    { "icon": "heat", "title": "Otopná tělesa" },
+    { "icon": "kitchen", "title": "Příprava kuchyně" }
+  ]
+}

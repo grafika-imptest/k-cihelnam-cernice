@@ -1,0 +1,7 @@
+{
+  "path": "k-overeni/", "title": "Stav návrhu a položky k ověření",
+  "blocks": [
+    { "type": "PageHero", "eyebrow": "Návrh ke kontrole", "title": "Stav návrhu a položky k ověření", "crumbs": [{ "label": "Úvod", "href": "" }, { "label": "Stav návrhu" }] },
+    { "type": "VerifyInfo" }
+  ]
+}

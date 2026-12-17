@@ -1,0 +1,14 @@
+{
+  "_meta": { "note": "Dokumenty ke stažení. Bez souboru = chybí podklad." },
+  "groups": [ { "id": "prodej", "title": "Nabídka bytů" }, { "id": "standardy", "title": "Standardy a technika" }, { "id": "financovani", "title": "Koupě a financování" } ],
+  "items": [
+    { "group": "prodej", "title": "Soupis bytových jednotek a schéma areálu", "file": "docs/kc-soupis-jednotek.pdf", "valid": "projectstudio8, 10. 12. 2026" },
+    { "group": "prodej", "title": "Rozdělení sklepů a parkovacích stání", "file": "docs/kc-schema-sklepy-stani.pdf", "valid": "projectstudio8, 10. 12. 2026" },
+    { "group": "prodej", "title": "Ceník bytů", "gap": "ceník nejdříve 5/2027" },
+    { "group": "standardy", "title": "Standardy vybavení bytů (PDF)", "gap": "standardy zatím nejsou k dispozici" },
+    { "group": "standardy", "title": "Průkaz energetické náročnosti budov", "gap": "PENB (dle dokumentace třída B)" },
+    { "group": "financovani", "title": "Postup financování", "gap": "projektová verze pro K Cihelnám" },
+    { "group": "financovani", "title": "Pravidla klientských změn", "gap": "projektová verze pro K Cihelnám" },
+    { "group": "financovani", "title": "Vzor rezervační smlouvy", "gap": "vzor smlouvy" }
+  ]
+}

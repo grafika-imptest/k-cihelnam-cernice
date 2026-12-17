@@ -1,0 +1,27 @@
+{
+  "path": "",
+  "title": null,
+  "scripts": ["hrot.js"],
+  "blocks": [
+    { "type": "HeroRotator", "kicker": "Nové byty v Plzni-Černicích · K Cihelnám", "title": "Byt? Tady dostanete mnohem víc.",
+      "lead": "70 nových bytů v plzeňských Černicích. Tři bytové domy, zelený vnitroblok, společné pobytové terasy a parkování v suterénu.",
+      "slides": [
+        { "video": "kc-vrc-006", "label": "70 bytů v Černicích", "sub": "3 domy · 6 vstupů" },
+        { "video": "kc-vrc-002", "label": "Zelený vnitroblok", "sub": "56 % plochy tvoří zeleň" },
+        { "video": "kc-vrc-012", "label": "Cihelné fasády", "sub": "navazují na historii místa" }
+      ] },
+    { "type": "Intro", "eyebrow": "O projektu", "title": "Nové místo pro život v Černicích", "image": "kc-0021", "imageAlt": "Bytový dům s cihelnou fasádou a vstupem z vnitrobloku" },
+    { "type": "ProjectTiles" },
+    { "type": "Features", "eyebrow": "Proč K Cihelnám", "title": "Za dveřmi bytu váš domov nekončí", "ids": ["vnitroblok", "terasy", "parkovani", "venku", "meritko"] },
+    { "type": "SelectorTeaser", "eyebrow": "Nabídka bytů", "title": "Tři domy, šest vstupů, 70 bytů", "lead": "Vyberte dům, vchod a patro. U každého bytu najdete půdorys, plochy místností, sklep, parkovací stání a prodejní list ke stažení." },
+    { "type": "VideoBanner", "video": "kc-vrc-005", "eyebrow": "Váš domov nekončí za dveřmi", "title": "Z obýváku na lodžii, z lodžie do zeleně", "text": "Každý byt má svůj kousek venku – lodžii, nebo v přízemí terasu se zahradou.", "cta": { "label": "Vybrat jednotku", "href": "nabidka/" } },
+    { "type": "BrickStory" },
+    { "type": "Gallery", "eyebrow": "Galerie", "title": "Vnitroblok, střešní terasy, fasády", "filters": true, "ids": ["kc-0023", "kc-0039", "kc-0021", "kc-0044", "kc-0019", "kc-0042"], "more": "projekt/#galerie" },
+    { "type": "StandardsTeaser", "eyebrow": "Standardy", "title": "Technologie domu", "lead": "Osobní výtah, optický internet a trojskla. Kompletní standardy vybavení bytů doplníme po dodání finální specifikace." },
+    { "type": "LocationTeaser", "eyebrow": "Lokalita", "title": "Černice – město na dosah, vlastní čtvrť kolem vás" },
+    { "type": "Timeline", "eyebrow": "Stav projektu", "title": "Připravujeme zahájení prodeje", "local": true },
+    { "type": "NewsList", "eyebrow": "Aktuality", "title": "Novinky z projektu", "limit": 3 },
+    { "type": "Developer", "variant": "compact" },
+    { "type": "ContactForm", "eyebrow": "Registrace zájemců", "title": "Získejte informace jako první", "paper": true }
+  ]
+}

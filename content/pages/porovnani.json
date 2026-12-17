@@ -1,0 +1,7 @@
+{
+  "path": "porovnani/", "title": "Porovnání bytů", "scripts": ["lists.js"],
+  "blocks": [
+    { "type": "PageHero", "eyebrow": "Porovnání", "title": "Porovnání bytů", "crumbs": [{ "label": "Úvod", "href": "" }, { "label": "Porovnání" }] },
+    { "type": "Compare" }
+  ]
+}

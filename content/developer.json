@@ -1,0 +1,79 @@
+{
+  "_meta": {
+    "note": "Developer – texty doslovně z ikoplzen.cz a ikoplzen.imptest.cz (nová centrála IKO, copy dodané klientem/IMPnet). Čísla ze stat bandu centrály nejsou nezávisle ověřena.",
+    "source": "ikoplzen.cz, ikoplzen.imptest.cz (5. 10. 2026)"
+  },
+  "eyebrow": "Developer projektu",
+  "title": "Místo, které si vybíráme stejně pečlivě jako vy.",
+  "paragraphs": [
+    "Jsme rodinná stavební a developerská firma z Plzně. Od roku 1991 stavíme domy — a od roku 2003 také vlastní rezidenční projekty. Vše pod jednou střechou: přípravu, realizaci i prodej.",
+    "Kupujete u nás jistotu, ne jen metry čtvereční. Vlastní kapitál, vlastní realizační tým a přímé jednání znamenají, že za kvalitou stojí konkrétní lidé — ti, kteří dům skutečně staví."
+  ],
+  "history": "Společnost IKO zahájila svoji činnost v roce 1991. Od roku 2003 se společnost začala také zabývat vlastní developerskou činností zaměřenou převážně na výstavbu rodinných domů, řadových domů a bytů v rámci nově vznikajících lokalit pro bydlení. Za výstavbu obytné lokality Újezd – Na Dražkách, zejména pak za její komplexní a architektonické řešení, obdržela dokonce firma titul „Stavba roku Plzeňského kraje 2017“.",
+  "stats": [
+    {
+      "value": "35",
+      "label": "let na trhu",
+      "sub": "Rodinná firma z Plzně od roku 1991"
+    },
+    {
+      "value": "1875+",
+      "label": "postavených bytových jednotek",
+      "sub": "Od roku 2003 do dnes",
+      "verify": true
+    },
+    {
+      "value": "19+",
+      "label": "realizovaných kompletních projektů",
+      "sub": "Celé obytné lokality",
+      "verify": true
+    },
+    {
+      "value": "100 %",
+      "label": "vlastní kapitál",
+      "sub": "Bez rizika zastavení projektu",
+      "verify": true
+    }
+  ],
+  "_src_stats": "Stat band ikoplzen.imptest.cz – hodnoty dodal klient do nové centrály, nezávisle neověřeno → K OVĚŘENÍ před spuštěním.",
+  "benefits": [
+    "prodej nemovitostí probíhá zcela v naší režii bez účasti dalších zprostředkovatelů",
+    "samozřejmostí je snaha a ochota vyhovět přáním našich zákazníků v rámci jejich požadavků na provedení klientských změn",
+    "výstavba je realizována naší společností, popř. spolupracujícími firmami pod dohledem našich stavbyvedoucích a mistrů",
+    "v případě zájmu možnost zajištění financování koupě nemovitostí"
+  ],
+  "_src_benefits": "ikoplzen.cz – Výhody pro naše klienty (výběr, doslovně)",
+  "projectsTitle": "Další projekty IKO",
+  "completedTitle": "Stavby, ve kterých se už bydlí",
+  "completed": [
+    {
+      "name": "K Plzenci 3",
+      "location": "Plzeň – Černice",
+      "years": "2013–2017",
+      "img": "media/ref/k-plzenci-3-sm.jpg",
+      "note": "Polyfunkční domy s 52 bytovými jednotkami – jen pár ulic od K Cihelnám."
+    },
+    {
+      "name": "K Plzenci 4",
+      "location": "Plzeň – Černice",
+      "years": "2013–2015",
+      "img": "media/ref/k-plzenci-4-sm.jpg",
+      "note": "Deset řadových domů ve dvou řadách naproti sobě."
+    },
+    {
+      "name": "Újezd – jih, 1. etapa",
+      "location": "Plzeň – Újezd",
+      "years": "2019–2027",
+      "img": "media/ref/ujezd-jih-sm.jpg",
+      "note": "154 bytů v bytových domech, 35 řadových a 15 samostatných rodinných domů."
+    },
+    {
+      "name": "Nepomucká – západ",
+      "location": "Plzeň",
+      "years": "",
+      "img": "media/ref/nepomucka-sm.jpg",
+      "note": ""
+    }
+  ],
+  "_src_completed": "ikoplzen.cz (data centrálního webu IKO, projects.js). Doplnit nově dokončené projekty – dle podkladu klienta."
+}

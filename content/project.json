@@ -1,0 +1,82 @@
+{
+  "_meta": { "note": "Projekt – texty a fakta z marketingového podkladu klienta (kap. 2, 3, 5, 6, 12). Co podklad sám označuje k ověření, nese příznak verify." },
+  "introShort": "Nové místo pro život vzniká v plzeňských Černicích. Projekt K Cihelnám tvoří tři bytové domy se 70 byty, které společně vytvářejí přehledný obytný celek.",
+  "intro": "Jeho přirozeným centrem je zelený vnitroblok s místem pro odpočinek i dětské hry. Obyvatelům budou k dispozici také společné pobytové terasy na střechách a podzemní parkování.",
+  "about": [
+    "K Cihelnám je nový obytný soubor tří bytových domů v plzeňské městské části Černice. Šest samostatných vstupů a celkem 70 bytů vytváří rezidenční celek, který navazuje na charakter okolní nízkopodlažní bytové zástavby.",
+    "Domy jsou uspořádány tak, aby mezi nimi vznikl vnitroblok s vegetačními plochami a místem pro společné využití. V suterénu se nachází parkování pro obyvatele, sklepní kóje a technické zázemí. Střechy jsou navrženy s vegetačním souvrstvím; nad jednotlivými vstupy vzniknou společné pobytové terasy.",
+    "Architektonické řešení pracuje s členěním fasád, vodorovným zvýrazněním stropních rovin a kombinací lícového cihelného obkladu a omítky. Cihla odkazuje na historickou výrobu cihel v okolí a dává projektu lokální charakter."
+  ],
+  "tiles": [
+    { "value": "70", "label": "bytů v jednom rezidenčním projektu" },
+    { "value": "3 / 6", "label": "bytové domy a samostatné vstupy" },
+    { "value": "56 %", "label": "plochy areálu tvoří zeleň" },
+    { "value": "70", "label": "navržených podzemních parkovacích stání" }
+  ],
+  "features": [
+    {
+      "id": "vnitroblok", "eyebrow": "Zelené srdce projektu", "title": "Vnitroblok, který propojuje",
+      "text": "Zeleň, lavičky a herní plocha vytvářejí prostor, kde můžete zpomalit, potkat sousedy nebo nechat děti chvíli si hrát. V návrhu projektu tvoří zeleň 56 % plochy areálu.",
+      "bullets": ["šest míst k sezení – lavičky", "herní plocha s pískovištěm a herním prvkem", "56 % plochy areálu tvoří zeleň"],
+      "image": "kc-0023", "imageAlt": "Vnitroblok s pískovištěm a lavičkami", "video": "kc-vrc-004"
+    },
+    {
+      "id": "terasy", "eyebrow": "Prostor i mimo váš byt", "title": "Společné pobytové terasy na střechách",
+      "text": "Součástí návrhu jsou společné pobytové zahrady na střechách jednotlivých vstupů. Nabízejí další možnost, jak si užít chvíle venku, aniž byste museli opustit svůj domovský areál.",
+      "bullets": ["terasa nad každým vstupem", "společný prostor obyvatel daného vchodu", "vegetační střechy"],
+      "image": "kc-0039", "imageAlt": "Společná pobytová terasa na střeše bytového domu",
+      "verify": "Režim užívání teras (společné pro vstup / minizahrádky) a jejich vybavení potvrdí klient. Nejde o soukromé terasy bytů."
+    },
+    {
+      "id": "parkovani", "eyebrow": "Parkování v suterénu", "title": "Bez každodenního hledání místa",
+      "text": "Pro rezidenty je navrženo podzemní parkování v suterénu domu – 70 stání, jedno na každou bytovou jednotku. Vnější parkovací stání jsou připravena pro návštěvníky.",
+      "bullets": ["70 stání v podzemním podlaží", "sklepní kóje v suterénu", "venkovní stání pro návštěvy"],
+      "image": "kc-0029", "imageAlt": "Letecký pohled na areál K Cihelnám",
+      "verify": "Zda je stání součástí kupní ceny, nebo se prodává zvlášť, potvrdí klient s ceníkem."
+    },
+    {
+      "id": "venku", "eyebrow": "Zahrady, terasy, lodžie", "title": "Venkovní prostor podle svého",
+      "text": "Byty v 1. nadzemním podlaží mají terasy se zahradou, ostatní byty prostorné lodžie. Každý byt má svůj kousek venku.",
+      "bullets": ["1. NP: terasa se zahradou", "2. a 3. NP: lodžie", "venkovní prostor u každého bytu"],
+      "image": "kc-0044", "imageAlt": "Výhled z lodžie do vnitrobloku",
+      "verify": "Oplocení zahrad v 1. NP a přiřazení střešní minizahrádky bytům bez zahrady – dle podkladu, potvrdí klient."
+    },
+    {
+      "id": "meritko", "eyebrow": "Menší měřítko", "title": "Jen tři sousedé na patře",
+      "text": "Soubor tvoří tři bytové domy se šesti samostatnými vstupy. Každý dům má tři nadzemní podlaží a jedno podzemní. Na každém patře jsou maximálně čtyři byty – žádné dlouhé anonymní chodby.",
+      "bullets": ["6 samostatných vstupů", "max. 4 byty na patře", "osobní výtah v každém domě"],
+      "image": "kc-0021", "imageAlt": "Vstup do bytového domu z vnitrobloku"
+    }
+  ],
+  "brick": {
+    "eyebrow": "Fasády s historickým příběhem", "title": "Architektura, která navazuje na historii místa",
+    "text": "Keramické cihelné pásky nejsou pouze estetickým prvkem. Připomínají historickou cihlářskou tradici Černic, kde fungovalo několik cihelen využívajících místní naleziště cihlářské hlíny.",
+    "image": "kc-0019", "imageAlt": "Detail cihelné fasády u vstupu",
+    "gap": "Historické fotografie a texty o černických cihelnách (archiv, kronika obce) – doplní klient"
+  },
+  "technical": [
+    { "label": "Bytové domy / vstupy", "value": "3 bytové domy, 6 samostatných vstupů" },
+    { "label": "Podlažnost", "value": "3 nadzemní podlaží + 1 podzemní podlaží" },
+    { "label": "Počet bytů", "value": "70 (1+kk až 4+kk)" },
+    { "label": "Výtahy", "value": "osobní výtah v každém domě" },
+    { "label": "Vytápění", "value": "centrální zdroj – sestava plynových kotlů" },
+    { "label": "Teplá voda", "value": "zásobník v technické místnosti u kotlů" },
+    { "label": "Datové připojení", "value": "FTTH – optika s možností optické zásuvky v bytě" },
+    { "label": "Okna", "value": "plastová okna s izolačním trojsklem", "verify": "Profil, součinitel a barevnost potvrdí standardy." },
+    { "label": "Větrání", "value": "nucené větrání v koupelnách a WC" },
+    { "label": "Energetická třída (PENB)", "value": "B", "verify": "Dle dokumentace – PENB dodá klient." }
+  ],
+  "timeline": [
+    { "label": "Příprava projektu a dokumentace", "value": "probíhá", "done": true },
+    { "label": "Registrace zájemců", "value": "nyní", "done": true },
+    { "label": "Zveřejnění ceníku a zahájení prodeje", "value": "termín upřesníme", "verify": "Ceník nejdříve 5/2027, start prodeje plánován od 6/2027 – dle CRM, nepotvrzeno klientem." },
+    { "label": "Zahájení výstavby", "value": "termín upřesníme", "verify": "Dokumentace uvádí předpoklad realizace 3Q 2027 – 3Q 2029; zveřejnit až po potvrzení." },
+    { "label": "Dokončení a předání bytů", "value": "termín upřesníme", "verify": "Nezveřejňovat bez potvrzení." }
+  ],
+  "dontSay": [
+    "Neslibovat klidné prostředí bez hluku – lokalita je v městském prostředí.",
+    "Nepopisovat projekt jako bezbariérový – bezbariérové řešení bytů není navrženo.",
+    "Neuvádět rekuperaci ani podlahové vytápění, pokud nebudou potvrzeny."
+  ],
+  "areaNote": "Součet podlahových ploch 70 bytů dle prodejních listů je 4 065 m². Marketingový podklad uvádí užitnou plochu bytů celkem 4 186 m² – rozdíl k ověření (pravděpodobně jiná metodika)."
+}

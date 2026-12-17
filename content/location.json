@@ -1,0 +1,24 @@
+{
+  "_meta": { "note": "Lokalita – texty z marketingového podkladu klienta (kap. 2G, 7). Vzdálenosti a časy podklad výslovně zakazuje uvádět bez ověření reálné trasy." },
+  "eyebrow": "Plzeň 8 – Černice",
+  "title": "Černice: Plzeň s vlastním tempem",
+  "lead": "Černice patří k jižní části Plzně a nabízejí kombinaci rezidenčního prostředí a městského zázemí. Modernizovaný sportovní areál v ulici K Cihelnám rozšířil možnosti pohybu pro děti i dospělé.",
+  "paragraphs": [
+    "Projekt K Cihelnám vzniká v jižní části Plzně, v městské části Černice. Lokalita nabízí rezidenční prostředí a současně napojení na širší městské zázemí. V okolí se nachází obchodní centrum Olympia Plzeň, Tyršova základní a mateřská škola a sportovní areál v ulici K Cihelnám.",
+    "V září 2026 byl po modernizaci otevřen sportovní areál v Černicích. Nabízí fotbalové hřiště s umělým povrchem, atletickou rovinku a dvě víceúčelová hřiště. Areál je určen sportovním klubům, školám i veřejnosti; konkrétní možnosti využití se řídí provozními pravidly správce."
+  ],
+  "address": "Území mezi ulicemi K Cihelnám, V Hliníku a K Losiné, Plzeň 8 – Černice",
+  "mapLink": "https://mapy.cz/?q=K%20Ciheln%C3%A1m%2C%20Plze%C5%88",
+  "categories": [
+    { "id": "sport", "title": "Sport a volný čas", "items": ["Sportovní areál K Cihelnám (po modernizaci od 23. 9. 2026)", "fotbalové hřiště s umělým povrchem", "atletická rovinka a 2 víceúčelová hřiště"] },
+    { "id": "skoly", "title": "Školy a školky", "items": ["Tyršova základní škola", "Tyršova mateřská škola"] },
+    { "id": "obchody", "title": "Nákupy a služby", "items": ["Obchodní centrum Olympia Plzeň", "obchody, služby a multikino"] },
+    { "id": "doprava", "title": "Doprava", "items": ["zastávky MHD v okolí", "napojení na jih Plzně"], "gap": "Konkrétní zastávky a linky MHD ověřit" },
+    { "id": "zdravi", "title": "Zdraví", "items": [], "gap": "Lékaři, lékárny – doplnit po ověření" },
+    { "id": "priroda", "title": "Příroda", "items": [], "gap": "Přírodní a vycházkové cíle – doplnit po ověření" }
+  ],
+  "sources": [
+    { "label": "Město Plzeň – modernizovaný sportovní areál Černice", "href": "https://plzen.eu/o-meste/aktuality/aktuality-z-mesta/v-cernicich-maji-moderni-sportoviste-rozsirovani-arealu-nekonci/" },
+    { "label": "Městský obvod Plzeň 8 – Černice", "href": "https://plzen.eu/o-meste/mestske-obvody/mestsky-obvod-plzen-8-cernice/" }
+  ]
+}

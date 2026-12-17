@@ -1,0 +1,16 @@
+{
+  "path": "projekt/", "section": "projekt/", "title": "O projektu",
+  "description": "K Cihelnám, Černice – tři bytové domy, šest vstupů a 70 bytů kolem zeleného vnitrobloku se společnými střešními terasami a parkováním v suterénu.",
+  "blocks": [
+    { "type": "PageHero", "eyebrow": "O projektu", "title": "Tři domy kolem zeleného vnitrobloku", "lead": "Přehledný obytný celek se 70 byty, šesti samostatnými vstupy a společnými místy k pobytu – ne anonymní velký komplex.", "image": "kc-0029", "imageAlt": "Letecký pohled na areál K Cihelnám" },
+    { "type": "ProjectTiles" },
+    { "type": "About", "eyebrow": "Koncept", "title": "Rezidenční celek, který navazuje na okolí" },
+    { "type": "VideoBanner", "video": "kc-vrc-003b", "eyebrow": "Animace", "title": "Areál z výšky" },
+    { "type": "Features" , "video": true },
+    { "type": "BrickStory" },
+    { "type": "TechFacts", "eyebrow": "Technické údaje", "title": "Technika přeložená do benefitů" },
+    { "type": "Timeline", "eyebrow": "Harmonogram", "title": "Stav projektu" },
+    { "type": "Gallery", "eyebrow": "Galerie", "title": "Vizualizace", "filters": true, "paper": true },
+    { "type": "CTA", "eyebrow": "Nabídka bytů", "title": "Vyberte si svůj byt", "text": "Přehled všech 70 bytů podle domu, vchodu a patra.", "button": "Vybrat jednotku", "href": "nabidka/", "image": "kc-0042", "imageAlt": "Večerní vnitroblok z lodžie" }
+  ]
+}

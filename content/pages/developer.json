@@ -1,0 +1,9 @@
+{
+  "path": "developer/", "section": "developer/", "title": "Developer IKO",
+  "description": "IKO stavby s.r.o. – plzeňský developer, realizace a prodej pod jednou střechou. Developer projektu K Cihelnám, Černice.",
+  "blocks": [
+    { "type": "PageHero", "eyebrow": "Developer", "title": "Za projektem stojí IKO Plzeň", "lead": "Plzeňský developer – příprava, realizace i prodej pod jednou střechou. Od roku 1991 stavíme domy, od roku 2003 vlastní rezidenční projekty.", "crumbs": [{ "label": "Úvod", "href": "" }, { "label": "Developer" }] },
+    { "type": "Developer", "variant": "full" },
+    { "type": "CTA", "eyebrow": "K Cihelnám", "title": "Další projekt IKO v Černicích", "text": "70 bytů ve třech domech kolem zeleného vnitrobloku.", "button": "Vybrat jednotku", "href": "nabidka/", "image": "kc-0000" }
+  ]
+}

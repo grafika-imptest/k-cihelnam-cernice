@@ -1,0 +1,9 @@
+{
+  "path": "standardy/", "section": "standardy/", "title": "Standardy",
+  "description": "Standardy a technologie bytových domů K Cihelnám, Černice – výtah, optika, vytápění, okna. Kompletní standardy vybavení připravujeme.",
+  "blocks": [
+    { "type": "PageHero", "eyebrow": "Standardy", "title": "Co bude součástí dodávky", "lead": "Kompletní standardy vybavení bytů doplníme po dodání finální specifikace. Níže najdete, co o technologiích domu víme už teď.", "crumbs": [{ "label": "Úvod", "href": "" }, { "label": "Standardy" }] },
+    { "type": "StandardsPending" },
+    { "type": "CTA", "eyebrow": "Registrace zájemců", "title": "Pošleme vám standardy, až budou hotové", "text": "Registrovaní zájemci dostanou standardy a ceník jako první.", "button": "Registrovat zájem", "href": "kontakt/", "image": "kc-0051", "imageAlt": "Ilustrační interiér obývacího pokoje" }
+  ]
+}
