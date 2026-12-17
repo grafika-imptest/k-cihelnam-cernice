@@ -201,7 +201,7 @@
       tip.classList.add('is-on');
     }
     function anchor(el) { var r = el.getBoundingClientRect(); return [r.left + r.width / 2, r.top + 4]; }
-    function go(e) { var b = box.querySelector('[data-ent-btn="' + e + '"]'); if (b) location.href = b.href; }
+    function go(e) { location.href = box.dataset.entHref + e; }
     ents.forEach(function (g) {
       g.addEventListener('pointermove', function (ev) { hl(g.dataset.ent, ev.clientX, ev.clientY); });
       g.addEventListener('pointerleave', function () { hl(null); });

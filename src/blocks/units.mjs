@@ -192,9 +192,8 @@ export function SelectorTeaser(p, c) {
       </ul>
       <a class="btn" href="${url('nabidka/')}">Vybrat jednotku ${icon('arrow', 'i--arrow')}</a>
     </div>
-    <div class="kc-steaser__plan" data-ent-link data-ent-info="${JSON.stringify(entInfo(c))}">
+    <div class="kc-steaser__plan" data-ent-link data-ent-href="${url('nabidka/?vchod=')}" data-ent-info="${JSON.stringify(entInfo(c))}">
       <div class="kc-steaser__map">${sitePlanSvg(c, { cls: 'kc-splan--teaser', wide: true })}</div>
-      <div class="kc-steaser__ents">${[1, 2, 3, 4, 5, 6].map((e) => html`<a href="${url(`nabidka/?vchod=${e}`)}" data-ent-btn="${e}"><b>${e}</b><span>${c.stats[`V${e}`].total} bytů</span></a>`)}</div>
       <div class="kc-etip" role="tooltip" aria-hidden="true" data-etip></div>
     </div>
   </div>

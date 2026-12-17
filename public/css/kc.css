@@ -250,7 +250,7 @@
 .kc-steaser .steaser__copy{position:relative;z-index:2}
 .kc-steaser__plan{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-self:stretch;min-height:clamp(520px,44vw,700px);background:none;border:0;padding:0;box-shadow:none}
 .kc-steaser__plan:hover{box-shadow:none}
-.kc-steaser__map{position:absolute;z-index:0;top:calc(-1 * clamp(4rem,3rem + 4vw,8rem));bottom:5.5rem;left:-12%;right:-18%;pointer-events:none;
+.kc-steaser__map{position:absolute;z-index:0;top:calc(-1 * clamp(4rem,3rem + 4vw,8rem));bottom:-2rem;left:-12%;right:-18%;pointer-events:none;
   -webkit-mask-image:radial-gradient(closest-side at 50% 50%,#000 72%,transparent 100%);mask-image:radial-gradient(closest-side at 50% 50%,#000 72%,transparent 100%)}
 .kc-steaser__map .kc-splan{display:block;width:100%;height:100%;max-height:none}
 .kc-steaser__map .kc-ent{pointer-events:auto}
